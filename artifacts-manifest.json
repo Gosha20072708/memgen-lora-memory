@@ -1,0 +1,44 @@
+{
+  "release": "v0.1.0",
+  "asset": "memgen-cpu-pilot-v0.1.0.zip",
+  "asset_sha256": "f194e4007647e0c5b0ed027268520897355e34bf45a67adcb853e1c508235541",
+  "files": [
+    {
+      "path": "ckpt_final/config.json",
+      "bytes": 716,
+      "sha256": "40fea16a9d402e90728b9dcddb9e9fcc5b8b8f9c58e744e4bd91519bfc41c9e4"
+    },
+    {
+      "path": "ckpt_final/generation_config.json",
+      "bytes": 216,
+      "sha256": "ccf29c189a2d813fd59fa18e88f39679fdd6b5d3c45b8f0a679a60a9336889ed"
+    },
+    {
+      "path": "ckpt_final/model.safetensors",
+      "bytes": 15733752,
+      "sha256": "98af59bbbe3b2ed4e110b4f8906a4a8c7a09125afe16e47fee629a0e607afca7"
+    },
+    {
+      "path": "ckpt_final/tokenizer.json",
+      "bytes": 193788,
+      "sha256": "05aadf0eb6d4e73ddf37af1b4c75c8fa14af88979b7366e710bae1e28f2fc034"
+    },
+    {
+      "path": "ckpt_final/tokenizer_config.json",
+      "bytes": 224,
+      "sha256": "6fa32322e595bbe6fcad486237a7c44e7864266838b04689db325a27e79fdee0"
+    },
+    {
+      "path": "results_v2/lora_bank.pt",
+      "bytes": 38717683,
+      "sha256": "38499f286cdb357a15cb62dd49105def1aace5bffe17eb5a4db132eb268b075f"
+    }
+  ],
+  "model": "Llama, 3,932,416 parameters; supplied CPU checkpoint",
+  "bank": {
+    "cells": 206,
+    "rank": 4,
+    "write_mode": "v2",
+    "params_per_cell": 45312
+  }
+}

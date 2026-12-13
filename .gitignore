@@ -1,0 +1,33 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.review_runtime/
+.pytest_cache/
+.ruff_cache/
+
+# Machine-local settings and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Model weights are provided as versioned release assets
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.zip
+*.tar.gz
+
+# New experiment outputs; supplied results_* directories remain versioned
+runs/
+/report_rebuilt.md
+ckpt/
+ckpt_*/loss_tail.json

@@ -1,0 +1,540 @@
+{
+ "write": {
+  "cells": 206,
+  "params_per_cell": 45312,
+  "mean_write_steps": 79.2,
+  "mean_write_seconds": 6.8,
+  "seen_question_acc_after_write": 1.0,
+  "memory_note_exact": 1.0
+ },
+ "address_only_methods": [],
+ "mrh_final": {
+  "ALL": {
+   "n": 600,
+   "acc": 0.66,
+   "recall": 0.852,
+   "all_evidence": 0.776,
+   "abstain_on_positive": 0.108,
+   "prompt_tokens": 17.3,
+   "lm_calls": 1.66,
+   "rounds": 1.13,
+   "sec": 0.04
+  },
+  "ALL_NEGATIVE": {
+   "n": 100,
+   "acc": 0.85,
+   "prompt_tokens": 14.0,
+   "lm_calls": 1,
+   "rounds": 0.24,
+   "sec": 0.019
+  },
+  "ALL_POSITIVE": {
+   "n": 500,
+   "acc": 0.622,
+   "recall": 0.852,
+   "all_evidence": 0.776,
+   "abstain_on_positive": 0.108,
+   "prompt_tokens": 17.9,
+   "lm_calls": 1.79,
+   "rounds": 1.31,
+   "sec": 0.044
+  },
+  "bridge_named": {
+   "n": 85,
+   "acc": 0.635,
+   "recall": 0.976,
+   "all_evidence": 0.976,
+   "abstain_on_positive": 0.024,
+   "prompt_tokens": 20.8,
+   "lm_calls": 1.96,
+   "rounds": 0.98,
+   "sec": 0.044
+  },
+  "bridge_named@held": {
+   "n": 29,
+   "acc": 0.517,
+   "recall": 0.966,
+   "all_evidence": 0.966,
+   "abstain_on_positive": 0.034,
+   "prompt_tokens": 22.4,
+   "lm_calls": 2,
+   "rounds": 0.97,
+   "sec": 0.044
+  },
+  "bridge_named@seen": {
+   "n": 56,
+   "acc": 0.696,
+   "recall": 0.982,
+   "all_evidence": 0.982,
+   "abstain_on_positive": 0.018,
+   "prompt_tokens": 19.9,
+   "lm_calls": 1.95,
+   "rounds": 0.98,
+   "sec": 0.043
+  },
+  "direct": {
+   "n": 90,
+   "acc": 1.0,
+   "recall": 1.0,
+   "all_evidence": 1.0,
+   "abstain_on_positive": 0.0,
+   "prompt_tokens": 12.3,
+   "lm_calls": 1,
+   "rounds": 1,
+   "sec": 0.021
+  },
+  "direct@seen": {
+   "n": 90,
+   "acc": 1.0,
+   "recall": 1.0,
+   "all_evidence": 1.0,
+   "abstain_on_positive": 0.0,
+   "prompt_tokens": 12.3,
+   "lm_calls": 1,
+   "rounds": 1,
+   "sec": 0.021
+  },
+  "indirect_persona": {
+   "n": 85,
+   "acc": 0.2,
+   "recall": 0.529,
+   "all_evidence": 0.529,
+   "abstain_on_positive": 0.447,
+   "prompt_tokens": 21.2,
+   "lm_calls": 1.67,
+   "rounds": 0.55,
+   "sec": 0.039
+  },
+  "indirect_persona@held": {
+   "n": 26,
+   "acc": 0.115,
+   "recall": 0.5,
+   "all_evidence": 0.5,
+   "abstain_on_positive": 0.423,
+   "prompt_tokens": 20.8,
+   "lm_calls": 2,
+   "rounds": 0.58,
+   "sec": 0.046
+  },
+  "indirect_persona@seen": {
+   "n": 59,
+   "acc": 0.237,
+   "recall": 0.542,
+   "all_evidence": 0.542,
+   "abstain_on_positive": 0.458,
+   "prompt_tokens": 21.4,
+   "lm_calls": 1.53,
+   "rounds": 0.54,
+   "sec": 0.037
+  },
+  "multihop@held": {
+   "n": 58,
+   "acc": 0.466,
+   "recall": 0.823,
+   "all_evidence": 0.517,
+   "abstain_on_positive": 0.052,
+   "prompt_tokens": 20.1,
+   "lm_calls": 2.62,
+   "rounds": 2.43,
+   "sec": 0.074
+  },
+  "multihop@seen": {
+   "n": 62,
+   "acc": 0.548,
+   "recall": 0.847,
+   "all_evidence": 0.613,
+   "abstain_on_positive": 0.097,
+   "prompt_tokens": 19.3,
+   "lm_calls": 2.53,
+   "rounds": 2.32,
+   "sec": 0.071
+  },
+  "multihop_2": {
+   "n": 50,
+   "acc": 0.74,
+   "recall": 0.92,
+   "all_evidence": 0.84,
+   "abstain_on_positive": 0.06,
+   "prompt_tokens": 16.3,
+   "lm_calls": 2.16,
+   "rounds": 1.96,
+   "sec": 0.059
+  },
+  "multihop_3": {
+   "n": 40,
+   "acc": 0.325,
+   "recall": 0.775,
+   "all_evidence": 0.375,
+   "abstain_on_positive": 0.1,
+   "prompt_tokens": 19.9,
+   "lm_calls": 2.58,
+   "rounds": 2.33,
+   "sec": 0.071
+  },
+  "multihop_4": {
+   "n": 30,
+   "acc": 0.367,
+   "recall": 0.775,
+   "all_evidence": 0.367,
+   "abstain_on_positive": 0.067,
+   "prompt_tokens": 24.9,
+   "lm_calls": 3.27,
+   "rounds": 3.13,
+   "sec": 0.097
+  },
+  "multihop_bridge": {
+   "n": 30,
+   "acc": 0.367,
+   "recall": 0.828,
+   "all_evidence": 0.633,
+   "abstain_on_positive": 0.1,
+   "prompt_tokens": 26.5,
+   "lm_calls": 2.73,
+   "rounds": 2,
+   "sec": 0.066
+  },
+  "multihop_bridge@held": {
+   "n": 12,
+   "acc": 0.417,
+   "recall": 0.875,
+   "all_evidence": 0.667,
+   "abstain_on_positive": 0.083,
+   "prompt_tokens": 26.7,
+   "lm_calls": 3,
+   "rounds": 2.08,
+   "sec": 0.074
+  },
+  "multihop_bridge@seen": {
+   "n": 18,
+   "acc": 0.333,
+   "recall": 0.796,
+   "all_evidence": 0.611,
+   "abstain_on_positive": 0.111,
+   "prompt_tokens": 26.4,
+   "lm_calls": 2.56,
+   "rounds": 1.94,
+   "sec": 0.06
+  },
+  "negative/broken_chain": {
+   "n": 25,
+   "acc": 0.88,
+   "prompt_tokens": 17.4,
+   "lm_calls": 1.72,
+   "rounds": 0.44,
+   "sec": 0.031
+  },
+  "negative/missing_attr": {
+   "n": 25,
+   "acc": 0.88,
+   "prompt_tokens": 14.3,
+   "lm_calls": 1.8,
+   "rounds": 0.16,
+   "sec": 0.028
+  },
+  "negative/near_miss": {
+   "n": 25,
+   "acc": 0.76,
+   "prompt_tokens": 12.4,
+   "lm_calls": 0.36,
+   "rounds": 0.24,
+   "sec": 0.012
+  },
+  "negative/unknown_entity": {
+   "n": 25,
+   "acc": 0.88,
+   "prompt_tokens": 12.0,
+   "lm_calls": 0.12,
+   "rounds": 0.12,
+   "sec": 0.006
+  },
+  "paraphrase": {
+   "n": 90,
+   "acc": 0.867,
+   "recall": 0.922,
+   "all_evidence": 0.922,
+   "abstain_on_positive": 0.022,
+   "prompt_tokens": 12.5,
+   "lm_calls": 1.18,
+   "rounds": 1,
+   "sec": 0.025
+  },
+  "paraphrase@held": {
+   "n": 90,
+   "acc": 0.867,
+   "recall": 0.922,
+   "all_evidence": 0.922,
+   "abstain_on_positive": 0.022,
+   "prompt_tokens": 12.5,
+   "lm_calls": 1.18,
+   "rounds": 1,
+   "sec": 0.025
+  }
+ },
+ "kvh_final": {
+  "ALL": {
+   "n": 600,
+   "acc": 0.557,
+   "recall": 0.717,
+   "all_evidence": 0.602,
+   "abstain_on_positive": 0.116,
+   "prompt_tokens": 17.3,
+   "lm_calls": 1.69,
+   "rounds": 0.79,
+   "sec": 0.04
+  },
+  "ALL_NEGATIVE": {
+   "n": 100,
+   "acc": 0.83,
+   "prompt_tokens": 14.0,
+   "lm_calls": 0.97,
+   "rounds": 0.2,
+   "sec": 0.023
+  },
+  "ALL_POSITIVE": {
+   "n": 500,
+   "acc": 0.502,
+   "recall": 0.717,
+   "all_evidence": 0.602,
+   "abstain_on_positive": 0.116,
+   "prompt_tokens": 17.9,
+   "lm_calls": 1.84,
+   "rounds": 0.91,
+   "sec": 0.043
+  },
+  "bridge_named": {
+   "n": 85,
+   "acc": 0.635,
+   "recall": 0.976,
+   "all_evidence": 0.976,
+   "abstain_on_positive": 0.024,
+   "prompt_tokens": 20.8,
+   "lm_calls": 1.96,
+   "rounds": 0.98,
+   "sec": 0.042
+  },
+  "bridge_named@held": {
+   "n": 29,
+   "acc": 0.517,
+   "recall": 0.966,
+   "all_evidence": 0.966,
+   "abstain_on_positive": 0.034,
+   "prompt_tokens": 22.4,
+   "lm_calls": 2,
+   "rounds": 0.97,
+   "sec": 0.042
+  },
+  "bridge_named@seen": {
+   "n": 56,
+   "acc": 0.696,
+   "recall": 0.982,
+   "all_evidence": 0.982,
+   "abstain_on_positive": 0.018,
+   "prompt_tokens": 19.9,
+   "lm_calls": 1.95,
+   "rounds": 0.98,
+   "sec": 0.041
+  },
+  "direct": {
+   "n": 90,
+   "acc": 1.0,
+   "recall": 1.0,
+   "all_evidence": 1.0,
+   "abstain_on_positive": 0.0,
+   "prompt_tokens": 12.3,
+   "lm_calls": 1,
+   "rounds": 1,
+   "sec": 0.023
+  },
+  "direct@seen": {
+   "n": 90,
+   "acc": 1.0,
+   "recall": 1.0,
+   "all_evidence": 1.0,
+   "abstain_on_positive": 0.0,
+   "prompt_tokens": 12.3,
+   "lm_calls": 1,
+   "rounds": 1,
+   "sec": 0.023
+  },
+  "indirect_persona": {
+   "n": 85,
+   "acc": 0.2,
+   "recall": 0.529,
+   "all_evidence": 0.529,
+   "abstain_on_positive": 0.447,
+   "prompt_tokens": 21.2,
+   "lm_calls": 1.67,
+   "rounds": 0.55,
+   "sec": 0.039
+  },
+  "indirect_persona@held": {
+   "n": 26,
+   "acc": 0.115,
+   "recall": 0.5,
+   "all_evidence": 0.5,
+   "abstain_on_positive": 0.423,
+   "prompt_tokens": 20.8,
+   "lm_calls": 2,
+   "rounds": 0.58,
+   "sec": 0.045
+  },
+  "indirect_persona@seen": {
+   "n": 59,
+   "acc": 0.237,
+   "recall": 0.542,
+   "all_evidence": 0.542,
+   "abstain_on_positive": 0.458,
+   "prompt_tokens": 21.4,
+   "lm_calls": 1.53,
+   "rounds": 0.54,
+   "sec": 0.036
+  },
+  "multihop@held": {
+   "n": 58,
+   "acc": 0.0,
+   "recall": 0.375,
+   "all_evidence": 0.0,
+   "abstain_on_positive": 0.138,
+   "prompt_tokens": 20.1,
+   "lm_calls": 2.72,
+   "rounds": 1,
+   "sec": 0.068
+  },
+  "multihop@seen": {
+   "n": 62,
+   "acc": 0.0,
+   "recall": 0.388,
+   "all_evidence": 0.0,
+   "abstain_on_positive": 0.097,
+   "prompt_tokens": 19.3,
+   "lm_calls": 2.69,
+   "rounds": 1,
+   "sec": 0.068
+  },
+  "multihop_2": {
+   "n": 50,
+   "acc": 0.0,
+   "recall": 0.5,
+   "all_evidence": 0.0,
+   "abstain_on_positive": 0.1,
+   "prompt_tokens": 16.3,
+   "lm_calls": 2.22,
+   "rounds": 1,
+   "sec": 0.057
+  },
+  "multihop_3": {
+   "n": 40,
+   "acc": 0.0,
+   "recall": 0.333,
+   "all_evidence": 0.0,
+   "abstain_on_positive": 0.125,
+   "prompt_tokens": 19.9,
+   "lm_calls": 2.75,
+   "rounds": 1,
+   "sec": 0.07
+  },
+  "multihop_4": {
+   "n": 30,
+   "acc": 0.0,
+   "recall": 0.25,
+   "all_evidence": 0.0,
+   "abstain_on_positive": 0.133,
+   "prompt_tokens": 24.9,
+   "lm_calls": 3.47,
+   "rounds": 1,
+   "sec": 0.083
+  },
+  "multihop_bridge": {
+   "n": 30,
+   "acc": 0.4,
+   "recall": 0.394,
+   "all_evidence": 0.0,
+   "abstain_on_positive": 0.067,
+   "prompt_tokens": 26.5,
+   "lm_calls": 2.97,
+   "rounds": 0.93,
+   "sec": 0.072
+  },
+  "multihop_bridge@held": {
+   "n": 12,
+   "acc": 0.417,
+   "recall": 0.431,
+   "all_evidence": 0.0,
+   "abstain_on_positive": 0.0,
+   "prompt_tokens": 26.7,
+   "lm_calls": 3.25,
+   "rounds": 1,
+   "sec": 0.08
+  },
+  "multihop_bridge@seen": {
+   "n": 18,
+   "acc": 0.389,
+   "recall": 0.37,
+   "all_evidence": 0.0,
+   "abstain_on_positive": 0.111,
+   "prompt_tokens": 26.4,
+   "lm_calls": 2.78,
+   "rounds": 0.89,
+   "sec": 0.067
+  },
+  "negative/broken_chain": {
+   "n": 25,
+   "acc": 0.8,
+   "prompt_tokens": 17.4,
+   "lm_calls": 1.64,
+   "rounds": 0.32,
+   "sec": 0.036
+  },
+  "negative/missing_attr": {
+   "n": 25,
+   "acc": 0.88,
+   "prompt_tokens": 14.3,
+   "lm_calls": 1.76,
+   "rounds": 0.12,
+   "sec": 0.035
+  },
+  "negative/near_miss": {
+   "n": 25,
+   "acc": 0.76,
+   "prompt_tokens": 12.4,
+   "lm_calls": 0.36,
+   "rounds": 0.24,
+   "sec": 0.014
+  },
+  "negative/unknown_entity": {
+   "n": 25,
+   "acc": 0.88,
+   "prompt_tokens": 12.0,
+   "lm_calls": 0.12,
+   "rounds": 0.12,
+   "sec": 0.007
+  },
+  "paraphrase": {
+   "n": 90,
+   "acc": 0.867,
+   "recall": 0.922,
+   "all_evidence": 0.922,
+   "abstain_on_positive": 0.022,
+   "prompt_tokens": 12.5,
+   "lm_calls": 1.18,
+   "rounds": 0.98,
+   "sec": 0.026
+  },
+  "paraphrase@held": {
+   "n": 90,
+   "acc": 0.867,
+   "recall": 0.922,
+   "all_evidence": 0.922,
+   "abstain_on_positive": 0.022,
+   "prompt_tokens": 12.5,
+   "lm_calls": 1.18,
+   "rounds": 0.98,
+   "sec": 0.026
+  }
+ },
+ "locality": {
+  "base_acc": 0.642,
+  "acc_with_random_1_cell": 0.558,
+  "acc_with_random_3_cells_merged": 0.333
+ }
+}

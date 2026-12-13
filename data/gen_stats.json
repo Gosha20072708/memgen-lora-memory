@@ -1,0 +1,23 @@
+{
+ "generated": {
+  "direct": 90,
+  "paraphrase": 90,
+  "multihop": 120,
+  "bridge_named": 85,
+  "indirect_persona": 85,
+  "multihop_bridge": 30,
+  "negative": 100
+ },
+ "kept": {
+  "direct": 90,
+  "paraphrase": 90,
+  "multihop": 120,
+  "bridge_named": 85,
+  "indirect_persona": 85,
+  "multihop_bridge": 30,
+  "negative": 100
+ },
+ "dropped": {
+  "lexical_cue": 0
+ }
+}

@@ -1,0 +1,262 @@
+{
+ "label_errors": 0,
+ "label_error_examples": [],
+ "names_unique": true,
+ "closest_name_pairs": [
+  [
+   4,
+   "Falcyr",
+   "Zankor"
+  ],
+  [
+   4,
+   "Jortav",
+   "Varzan"
+  ],
+  [
+   4,
+   "liryor-search",
+   "reltor-search"
+  ],
+  [
+   5,
+   "Bexgal Malski",
+   "Falfal Falski"
+  ],
+  [
+   5,
+   "Drahal Groski",
+   "Drahal Gilane"
+  ],
+  [
+   5,
+   "Falcyr",
+   "Fenmal"
+  ]
+ ],
+ "leakage": 0,
+ "duplicate_questions": 0,
+ "n_cells": 206,
+ "n_queries": 600,
+ "by_type": {
+  "direct": 90,
+  "paraphrase": 90,
+  "multihop": 120,
+  "bridge_named": 85,
+  "indirect_persona": 85,
+  "multihop_bridge": 30,
+  "negative": 100
+ },
+ "by_subtype": {
+  "direct/person.team": 14,
+  "paraphrase/person.team": 14,
+  "direct/person.role": 17,
+  "paraphrase/person.role": 17,
+  "direct/client.service": 5,
+  "paraphrase/client.service": 5,
+  "direct/service.owner": 6,
+  "paraphrase/service.owner": 6,
+  "direct/person.manager": 13,
+  "paraphrase/person.manager": 13,
+  "direct/person.city": 10,
+  "paraphrase/person.city": 10,
+  "direct/client.manager": 3,
+  "paraphrase/client.manager": 3,
+  "direct/service.database": 3,
+  "paraphrase/service.database": 3,
+  "direct/service.runtime": 8,
+  "paraphrase/service.runtime": 8,
+  "direct/team.channel": 3,
+  "paraphrase/team.channel": 3,
+  "direct/team.lead": 2,
+  "paraphrase/team.lead": 2,
+  "direct/user.home_city": 1,
+  "paraphrase/user.home_city": 1,
+  "direct/user.parents_city": 1,
+  "paraphrase/user.parents_city": 1,
+  "direct/person.diet": 2,
+  "paraphrase/person.diet": 2,
+  "direct/service.depends": 2,
+  "paraphrase/service.depends": 2,
+  "multihop/2hop": 50,
+  "multihop/3hop": 40,
+  "multihop/4hop": 30,
+  "bridge_named/diet": 25,
+  "bridge_named/tz": 25,
+  "bridge_named/runtime": 20,
+  "bridge_named/database": 15,
+  "indirect_persona/diet": 25,
+  "indirect_persona/home_tz": 20,
+  "indirect_persona/parents_tz": 20,
+  "indirect_persona/python": 20,
+  "multihop_bridge/database": 7,
+  "multihop_bridge/diet": 8,
+  "multihop_bridge/tz": 8,
+  "multihop_bridge/runtime": 7,
+  "negative/unknown_entity": 25,
+  "negative/near_miss": 25,
+  "negative/missing_attr": 25,
+  "negative/broken_chain": 25
+ },
+ "hops": {
+  "2": 66,
+  "3": 54,
+  "4": 30
+ },
+ "yes_no_balance": {
+  "no": 57,
+  "yes": 70
+ },
+ "most_common_answer_share": {
+  "direct": [
+   "Rudsev",
+   0.067
+  ],
+  "paraphrase": [
+   "Rudsev",
+   0.067
+  ],
+  "multihop": [
+   "Palbex Bexis",
+   0.075
+  ],
+  "bridge_named": [
+   "yes",
+   0.388
+  ],
+  "indirect_persona": [
+   "yes",
+   0.294
+  ],
+  "multihop_bridge": [
+   "yes",
+   0.4
+  ],
+  "negative": [
+   "unknown",
+   1.0
+  ]
+ },
+ "cells_by_relation": {
+  "person.role": 31,
+  "person.team": 30,
+  "person.manager": 30,
+  "team.lead": 6,
+  "person.city": 31,
+  "person.diet": 9,
+  "team.channel": 6,
+  "service.owner": 14,
+  "service.runtime": 14,
+  "service.database": 8,
+  "service.depends": 6,
+  "client.manager": 8,
+  "client.service": 8,
+  "user.team": 1,
+  "user.home_city": 1,
+  "user.parents_city": 1,
+  "user.python": 1,
+  "user.diet": 1
+ },
+ "distinct_skeletons": {
+  "direct": 35,
+  "paraphrase": 33,
+  "multihop": 96,
+  "bridge_named": 61,
+  "indirect_persona": 51,
+  "multihop_bridge": 28,
+  "negative": 82
+ },
+ "retrieval_single_round": {
+  "direct": {
+   "bm25_R@10": 0.978,
+   "bm25_AllEv@10": 0.978,
+   "bm25_medrank": 1.0,
+   "tfidf_R@10": 0.978,
+   "tfidf_AllEv@10": 0.978,
+   "tfidf_medrank": 1.0
+  },
+  "paraphrase": {
+   "bm25_R@10": 0.967,
+   "bm25_AllEv@10": 0.967,
+   "bm25_medrank": 2.0,
+   "tfidf_R@10": 0.956,
+   "tfidf_AllEv@10": 0.956,
+   "tfidf_medrank": 2.0
+  },
+  "multihop_2": {
+   "bm25_R@10": 0.59,
+   "bm25_AllEv@10": 0.18,
+   "bm25_medrank": 31.75,
+   "tfidf_R@10": 0.61,
+   "tfidf_AllEv@10": 0.22,
+   "tfidf_medrank": 29.25
+  },
+  "multihop_3": {
+   "bm25_R@10": 0.375,
+   "bm25_AllEv@10": 0.0,
+   "bm25_medrank": 47.0,
+   "tfidf_R@10": 0.392,
+   "tfidf_AllEv@10": 0.025,
+   "tfidf_medrank": 50.0
+  },
+  "multihop_4": {
+   "bm25_R@10": 0.325,
+   "bm25_AllEv@10": 0.0,
+   "bm25_medrank": 39.25,
+   "tfidf_R@10": 0.383,
+   "tfidf_AllEv@10": 0.0,
+   "tfidf_medrank": 38.75
+  },
+  "bridge_named": {
+   "bm25_R@10": 0.988,
+   "bm25_AllEv@10": 0.988,
+   "bm25_medrank": 2,
+   "tfidf_R@10": 0.976,
+   "tfidf_AllEv@10": 0.976,
+   "tfidf_medrank": 3
+  },
+  "indirect_persona": {
+   "bm25_R@10": 0.0,
+   "bm25_AllEv@10": 0.0,
+   "bm25_medrank": 115,
+   "tfidf_R@10": 0.0,
+   "tfidf_AllEv@10": 0.0,
+   "tfidf_medrank": 115
+  },
+  "multihop_bridge": {
+   "bm25_R@10": 0.461,
+   "bm25_AllEv@10": 0.067,
+   "bm25_medrank": 26.5,
+   "tfidf_R@10": 0.494,
+   "tfidf_AllEv@10": 0.067,
+   "tfidf_medrank": 21.5
+  },
+  "negatives": {
+   "bm25_near_miss_distractor_top1": 0.52,
+   "tfidf_near_miss_distractor_top1": 0.52,
+   "bm25_missing_attr_distractor_top1": 0.64,
+   "tfidf_missing_attr_distractor_top1": 0.8
+  }
+ },
+ "write_data": {
+  "write_neg_total": 1217,
+  "write_steps_total": 313,
+  "write_questions_equal_to_test_questions": 0,
+  "write_neg_clash_with_own_seen_qa": 0,
+  "tpl_split_missing": 0
+ },
+ "tpl_split": {
+  "direct/seen": 90,
+  "paraphrase/held": 90,
+  "multihop/held": 58,
+  "multihop/seen": 62,
+  "bridge_named/seen": 56,
+  "bridge_named/held": 29,
+  "indirect_persona/seen": 59,
+  "indirect_persona/held": 26,
+  "multihop_bridge/seen": 18,
+  "multihop_bridge/held": 12,
+  "negative/held": 60,
+  "negative/seen": 40
+ }
+}
