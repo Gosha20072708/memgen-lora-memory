@@ -189,8 +189,10 @@ python make_report.py --data data --res results_v1:v1 results_v1b:v1 results_v2:
 
 ## Источники
 
+- [T-Search: как мы обучали агента многошаговому поиску — Т-Банк, Хабр](https://habr.com/ru/companies/tbank/articles/1060262/)
 - [Can a Language Model Learn Facts Continually in Its Weights?](https://arxiv.org/abs/2607.11020)
-- [Keep It InMind](https://arxiv.org/abs/2607.24368)
+- [Keep It InMind: Benchmarking the Implicit-Association Blind Spot in Agent Memory](https://arxiv.org/html/2607.24368)
+- [Benchmarking Deep Search over Heterogeneous Enterprise Data (HERB)](https://arxiv.org/html/2506.23139)
 - [User as Engram](https://arxiv.org/abs/2606.19172)
 - [MQuAKE](https://arxiv.org/abs/2305.14795)
 - [Memory Mosaics](https://arxiv.org/abs/2405.06394)
