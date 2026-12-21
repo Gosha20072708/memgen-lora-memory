@@ -1,0 +1,1327 @@
+{
+ "seed": 31,
+ "entities": {
+  "T00": {
+   "type": "team",
+   "name": "Vellir"
+  },
+  "T01": {
+   "type": "team",
+   "name": "Solmav"
+  },
+  "T02": {
+   "type": "team",
+   "name": "Faltav"
+  },
+  "T03": {
+   "type": "team",
+   "name": "Emstri"
+  },
+  "T04": {
+   "type": "team",
+   "name": "Brisol"
+  },
+  "T05": {
+   "type": "team",
+   "name": "Sevpal"
+  },
+  "P00": {
+   "type": "person",
+   "name": "Gilmav Briberg"
+  },
+  "P01": {
+   "type": "person",
+   "name": "Kyltri Dalov"
+  },
+  "P02": {
+   "type": "person",
+   "name": "Bripal Sevix"
+  },
+  "P03": {
+   "type": "person",
+   "name": "Relgro Rixis"
+  },
+  "P04": {
+   "type": "person",
+   "name": "Drasol Morane"
+  },
+  "P05": {
+   "type": "person",
+   "name": "Wyngal Rixell"
+  },
+  "P06": {
+   "type": "person",
+   "name": "Falmal Yelsen"
+  },
+  "P07": {
+   "type": "person",
+   "name": "Rixjen Rixane"
+  },
+  "P08": {
+   "type": "person",
+   "name": "Zantam Quoell"
+  },
+  "P09": {
+   "type": "person",
+   "name": "Tampex Eryov"
+  },
+  "P10": {
+   "type": "person",
+   "name": "Wexilm Cyrsen"
+  },
+  "P11": {
+   "type": "person",
+   "name": "Jenmal Galell"
+  },
+  "P12": {
+   "type": "person",
+   "name": "Trivex Wynard"
+  },
+  "P13": {
+   "type": "person",
+   "name": "Lircyr Cyrell"
+  },
+  "P14": {
+   "type": "person",
+   "name": "Zelquo Toris"
+  },
+  "P15": {
+   "type": "person",
+   "name": "Kyltri Quosen"
+  },
+  "P16": {
+   "type": "person",
+   "name": "Malfyr Fenane"
+  },
+  "P17": {
+   "type": "person",
+   "name": "Cyrtam Yorsen"
+  },
+  "P18": {
+   "type": "person",
+   "name": "Qirwyn Ilmane"
+  },
+  "P19": {
+   "type": "person",
+   "name": "Kyltri Lumski"
+  },
+  "P20": {
+   "type": "person",
+   "name": "Galwyn Nyrberg"
+  },
+  "P21": {
+   "type": "person",
+   "name": "Pexpyr Lumell"
+  },
+  "P22": {
+   "type": "person",
+   "name": "Triuvo Solix"
+  },
+  "P23": {
+   "type": "person",
+   "name": "Fyrnov Tamov"
+  },
+  "P24": {
+   "type": "person",
+   "name": "Ostdor Velski"
+  },
+  "P25": {
+   "type": "person",
+   "name": "Ilmquo Triberg"
+  },
+  "P26": {
+   "type": "person",
+   "name": "Zancreo Zorsen"
+  },
+  "P27": {
+   "type": "person",
+   "name": "Torkes Torur"
+  },
+  "P28": {
+   "type": "person",
+   "name": "Palrel Galis"
+  },
+  "P29": {
+   "type": "person",
+   "name": "Brimal Solur"
+  },
+  "P30": {
+   "type": "person",
+   "name": "Fyrery Varberg"
+  },
+  "S00": {
+   "type": "service",
+   "name": "toryor-ui"
+  },
+  "S01": {
+   "type": "service",
+   "name": "uvogro-scheduler"
+  },
+  "S02": {
+   "type": "service",
+   "name": "jennov-auth"
+  },
+  "S03": {
+   "type": "service",
+   "name": "jennov-notify"
+  },
+  "S04": {
+   "type": "service",
+   "name": "dalems-api"
+  },
+  "S05": {
+   "type": "service",
+   "name": "falbran-billing"
+  },
+  "S06": {
+   "type": "service",
+   "name": "ilmtri-reports"
+  },
+  "S07": {
+   "type": "service",
+   "name": "ilmtri-gateway"
+  },
+  "S08": {
+   "type": "service",
+   "name": "wexgal-worker"
+  },
+  "S09": {
+   "type": "service",
+   "name": "groorn-billing"
+  },
+  "S10": {
+   "type": "service",
+   "name": "zelvex-worker"
+  },
+  "S11": {
+   "type": "service",
+   "name": "halgal-gateway"
+  },
+  "S12": {
+   "type": "service",
+   "name": "lirost-worker"
+  },
+  "S13": {
+   "type": "service",
+   "name": "torzan-billing"
+  },
+  "C00": {
+   "type": "client",
+   "name": "Joruvo Retail"
+  },
+  "C01": {
+   "type": "client",
+   "name": "Cyrzor Labs"
+  },
+  "C02": {
+   "type": "client",
+   "name": "Tavlir Labs"
+  },
+  "C03": {
+   "type": "client",
+   "name": "Quoquo Media"
+  },
+  "C04": {
+   "type": "client",
+   "name": "Emsyor Bank"
+  },
+  "C05": {
+   "type": "client",
+   "name": "Novzel Logistics"
+  },
+  "C06": {
+   "type": "client",
+   "name": "Wynvel Media"
+  },
+  "C07": {
+   "type": "client",
+   "name": "Mavgal Labs"
+  },
+  "USER": {
+   "type": "user",
+   "name": "me"
+  }
+ },
+ "facts": [
+  [
+   "P00",
+   "person.role",
+   "head of engineering"
+  ],
+  [
+   "P01",
+   "person.team",
+   "T00"
+  ],
+  [
+   "P01",
+   "person.role",
+   "team lead"
+  ],
+  [
+   "P01",
+   "person.manager",
+   "P00"
+  ],
+  [
+   "T00",
+   "team.lead",
+   "P01"
+  ],
+  [
+   "P02",
+   "person.team",
+   "T01"
+  ],
+  [
+   "P02",
+   "person.role",
+   "team lead"
+  ],
+  [
+   "P02",
+   "person.manager",
+   "P00"
+  ],
+  [
+   "T01",
+   "team.lead",
+   "P02"
+  ],
+  [
+   "P03",
+   "person.team",
+   "T02"
+  ],
+  [
+   "P03",
+   "person.role",
+   "team lead"
+  ],
+  [
+   "P03",
+   "person.manager",
+   "P00"
+  ],
+  [
+   "T02",
+   "team.lead",
+   "P03"
+  ],
+  [
+   "P04",
+   "person.team",
+   "T03"
+  ],
+  [
+   "P04",
+   "person.role",
+   "team lead"
+  ],
+  [
+   "P04",
+   "person.manager",
+   "P00"
+  ],
+  [
+   "T03",
+   "team.lead",
+   "P04"
+  ],
+  [
+   "P05",
+   "person.team",
+   "T04"
+  ],
+  [
+   "P05",
+   "person.role",
+   "team lead"
+  ],
+  [
+   "P05",
+   "person.manager",
+   "P00"
+  ],
+  [
+   "T04",
+   "team.lead",
+   "P05"
+  ],
+  [
+   "P06",
+   "person.team",
+   "T05"
+  ],
+  [
+   "P06",
+   "person.role",
+   "team lead"
+  ],
+  [
+   "P06",
+   "person.manager",
+   "P00"
+  ],
+  [
+   "T05",
+   "team.lead",
+   "P06"
+  ],
+  [
+   "P07",
+   "person.team",
+   "T00"
+  ],
+  [
+   "P07",
+   "person.role",
+   "backend engineer"
+  ],
+  [
+   "P07",
+   "person.manager",
+   "P06"
+  ],
+  [
+   "P08",
+   "person.team",
+   "T00"
+  ],
+  [
+   "P08",
+   "person.role",
+   "data analyst"
+  ],
+  [
+   "P08",
+   "person.manager",
+   "P01"
+  ],
+  [
+   "P09",
+   "person.team",
+   "T00"
+  ],
+  [
+   "P09",
+   "person.role",
+   "account manager"
+  ],
+  [
+   "P09",
+   "person.manager",
+   "P01"
+  ],
+  [
+   "P10",
+   "person.team",
+   "T00"
+  ],
+  [
+   "P10",
+   "person.role",
+   "designer"
+  ],
+  [
+   "P10",
+   "person.manager",
+   "P01"
+  ],
+  [
+   "P11",
+   "person.team",
+   "T01"
+  ],
+  [
+   "P11",
+   "person.role",
+   "ML engineer"
+  ],
+  [
+   "P11",
+   "person.manager",
+   "P03"
+  ],
+  [
+   "P12",
+   "person.team",
+   "T01"
+  ],
+  [
+   "P12",
+   "person.role",
+   "designer"
+  ],
+  [
+   "P12",
+   "person.manager",
+   "P02"
+  ],
+  [
+   "P13",
+   "person.team",
+   "T01"
+  ],
+  [
+   "P13",
+   "person.role",
+   "SRE"
+  ],
+  [
+   "P13",
+   "person.manager",
+   "P01"
+  ],
+  [
+   "P14",
+   "person.team",
+   "T01"
+  ],
+  [
+   "P14",
+   "person.role",
+   "frontend engineer"
+  ],
+  [
+   "P14",
+   "person.manager",
+   "P04"
+  ],
+  [
+   "P15",
+   "person.team",
+   "T02"
+  ],
+  [
+   "P15",
+   "person.role",
+   "DevOps engineer"
+  ],
+  [
+   "P15",
+   "person.manager",
+   "P03"
+  ],
+  [
+   "P16",
+   "person.team",
+   "T02"
+  ],
+  [
+   "P16",
+   "person.role",
+   "SRE"
+  ],
+  [
+   "P16",
+   "person.manager",
+   "P03"
+  ],
+  [
+   "P17",
+   "person.team",
+   "T02"
+  ],
+  [
+   "P17",
+   "person.role",
+   "QA engineer"
+  ],
+  [
+   "P17",
+   "person.manager",
+   "P03"
+  ],
+  [
+   "P18",
+   "person.team",
+   "T02"
+  ],
+  [
+   "P18",
+   "person.role",
+   "frontend engineer"
+  ],
+  [
+   "P18",
+   "person.manager",
+   "P06"
+  ],
+  [
+   "P19",
+   "person.team",
+   "T03"
+  ],
+  [
+   "P19",
+   "person.role",
+   "QA engineer"
+  ],
+  [
+   "P19",
+   "person.manager",
+   "P01"
+  ],
+  [
+   "P20",
+   "person.team",
+   "T03"
+  ],
+  [
+   "P20",
+   "person.role",
+   "DevOps engineer"
+  ],
+  [
+   "P20",
+   "person.manager",
+   "P05"
+  ],
+  [
+   "P21",
+   "person.team",
+   "T03"
+  ],
+  [
+   "P21",
+   "person.role",
+   "DevOps engineer"
+  ],
+  [
+   "P21",
+   "person.manager",
+   "P05"
+  ],
+  [
+   "P22",
+   "person.team",
+   "T03"
+  ],
+  [
+   "P22",
+   "person.role",
+   "DevOps engineer"
+  ],
+  [
+   "P22",
+   "person.manager",
+   "P04"
+  ],
+  [
+   "P23",
+   "person.team",
+   "T04"
+  ],
+  [
+   "P23",
+   "person.role",
+   "ML engineer"
+  ],
+  [
+   "P23",
+   "person.manager",
+   "P05"
+  ],
+  [
+   "P24",
+   "person.team",
+   "T04"
+  ],
+  [
+   "P24",
+   "person.role",
+   "SRE"
+  ],
+  [
+   "P24",
+   "person.manager",
+   "P05"
+  ],
+  [
+   "P25",
+   "person.team",
+   "T04"
+  ],
+  [
+   "P25",
+   "person.role",
+   "DevOps engineer"
+  ],
+  [
+   "P25",
+   "person.manager",
+   "P05"
+  ],
+  [
+   "P26",
+   "person.team",
+   "T04"
+  ],
+  [
+   "P26",
+   "person.role",
+   "data analyst"
+  ],
+  [
+   "P26",
+   "person.manager",
+   "P03"
+  ],
+  [
+   "P27",
+   "person.team",
+   "T05"
+  ],
+  [
+   "P27",
+   "person.role",
+   "designer"
+  ],
+  [
+   "P27",
+   "person.manager",
+   "P05"
+  ],
+  [
+   "P28",
+   "person.team",
+   "T05"
+  ],
+  [
+   "P28",
+   "person.role",
+   "product manager"
+  ],
+  [
+   "P28",
+   "person.manager",
+   "P04"
+  ],
+  [
+   "P29",
+   "person.team",
+   "T05"
+  ],
+  [
+   "P29",
+   "person.role",
+   "SRE"
+  ],
+  [
+   "P29",
+   "person.manager",
+   "P02"
+  ],
+  [
+   "P30",
+   "person.team",
+   "T05"
+  ],
+  [
+   "P30",
+   "person.role",
+   "frontend engineer"
+  ],
+  [
+   "P30",
+   "person.manager",
+   "P06"
+  ],
+  [
+   "P00",
+   "person.city",
+   "Buenos Aires"
+  ],
+  [
+   "P01",
+   "person.city",
+   "Omsk"
+  ],
+  [
+   "P01",
+   "person.diet",
+   "shellfish"
+  ],
+  [
+   "P02",
+   "person.city",
+   "Krasnoyarsk"
+  ],
+  [
+   "P03",
+   "person.city",
+   "Brisbane"
+  ],
+  [
+   "P03",
+   "person.diet",
+   "vegetarian"
+  ],
+  [
+   "P04",
+   "person.city",
+   "Irkutsk"
+  ],
+  [
+   "P05",
+   "person.city",
+   "Vladivostok"
+  ],
+  [
+   "P06",
+   "person.city",
+   "Kaliningrad"
+  ],
+  [
+   "P06",
+   "person.diet",
+   "vegetarian"
+  ],
+  [
+   "P07",
+   "person.city",
+   "Vladivostok"
+  ],
+  [
+   "P07",
+   "person.diet",
+   "peanut"
+  ],
+  [
+   "P08",
+   "person.city",
+   "Baku"
+  ],
+  [
+   "P09",
+   "person.city",
+   "Tbilisi"
+  ],
+  [
+   "P09",
+   "person.diet",
+   "tree_nut"
+  ],
+  [
+   "P10",
+   "person.city",
+   "Dubai"
+  ],
+  [
+   "P10",
+   "person.diet",
+   "peanut"
+  ],
+  [
+   "P11",
+   "person.city",
+   "Irkutsk"
+  ],
+  [
+   "P11",
+   "person.diet",
+   "shellfish"
+  ],
+  [
+   "P12",
+   "person.city",
+   "Minsk"
+  ],
+  [
+   "P13",
+   "person.city",
+   "Tbilisi"
+  ],
+  [
+   "P13",
+   "person.diet",
+   "peanut"
+  ],
+  [
+   "P14",
+   "person.city",
+   "Samara"
+  ],
+  [
+   "P15",
+   "person.city",
+   "Shanghai"
+  ],
+  [
+   "P16",
+   "person.city",
+   "Tashkent"
+  ],
+  [
+   "P17",
+   "person.city",
+   "Tokyo"
+  ],
+  [
+   "P17",
+   "person.diet",
+   "peanut"
+  ],
+  [
+   "P18",
+   "person.city",
+   "Baku"
+  ],
+  [
+   "P18",
+   "person.diet",
+   "lactose"
+  ],
+  [
+   "P19",
+   "person.city",
+   "Omsk"
+  ],
+  [
+   "P19",
+   "person.diet",
+   "lactose"
+  ],
+  [
+   "P20",
+   "person.city",
+   "Moscow"
+  ],
+  [
+   "P21",
+   "person.city",
+   "Vladivostok"
+  ],
+  [
+   "P21",
+   "person.diet",
+   "shellfish"
+  ],
+  [
+   "P22",
+   "person.city",
+   "Minsk"
+  ],
+  [
+   "P23",
+   "person.city",
+   "Irkutsk"
+  ],
+  [
+   "P24",
+   "person.city",
+   "Yerevan"
+  ],
+  [
+   "P25",
+   "person.city",
+   "Irkutsk"
+  ],
+  [
+   "P25",
+   "person.diet",
+   "peanut"
+  ],
+  [
+   "P26",
+   "person.city",
+   "Tokyo"
+  ],
+  [
+   "P27",
+   "person.city",
+   "Istanbul"
+  ],
+  [
+   "P28",
+   "person.city",
+   "Seoul"
+  ],
+  [
+   "P29",
+   "person.city",
+   "Krasnoyarsk"
+  ],
+  [
+   "P29",
+   "person.diet",
+   "vegetarian"
+  ],
+  [
+   "P30",
+   "person.city",
+   "Tashkent"
+  ],
+  [
+   "T00",
+   "team.channel",
+   "#vellir-ops"
+  ],
+  [
+   "T01",
+   "team.channel",
+   "#solmav-eng"
+  ],
+  [
+   "T02",
+   "team.channel",
+   "#faltav-eng"
+  ],
+  [
+   "T03",
+   "team.channel",
+   "#emstri-ops"
+  ],
+  [
+   "T04",
+   "team.channel",
+   "#brisol-ops"
+  ],
+  [
+   "T05",
+   "team.channel",
+   "#sevpal-team"
+  ],
+  [
+   "S00",
+   "service.owner",
+   "T03"
+  ],
+  [
+   "S00",
+   "service.runtime",
+   "Python 3.11"
+  ],
+  [
+   "S00",
+   "service.database",
+   "PostgreSQL 9.6"
+  ],
+  [
+   "S01",
+   "service.owner",
+   "T02"
+  ],
+  [
+   "S01",
+   "service.runtime",
+   "Node.js 12"
+  ],
+  [
+   "S01",
+   "service.depends",
+   "S00"
+  ],
+  [
+   "S02",
+   "service.owner",
+   "T01"
+  ],
+  [
+   "S02",
+   "service.runtime",
+   "Python 3.9"
+  ],
+  [
+   "S02",
+   "service.database",
+   "PostgreSQL 13"
+  ],
+  [
+   "S02",
+   "service.depends",
+   "S01"
+  ],
+  [
+   "S03",
+   "service.owner",
+   "T01"
+  ],
+  [
+   "S03",
+   "service.runtime",
+   "Python 3.7"
+  ],
+  [
+   "S03",
+   "service.database",
+   "MySQL 5.7"
+  ],
+  [
+   "S03",
+   "service.depends",
+   "S01"
+  ],
+  [
+   "S04",
+   "service.owner",
+   "T05"
+  ],
+  [
+   "S04",
+   "service.runtime",
+   "Node.js 14"
+  ],
+  [
+   "S04",
+   "service.database",
+   "PostgreSQL 13"
+  ],
+  [
+   "S05",
+   "service.owner",
+   "T04"
+  ],
+  [
+   "S05",
+   "service.runtime",
+   "Go 1.17"
+  ],
+  [
+   "S05",
+   "service.database",
+   "PostgreSQL 16"
+  ],
+  [
+   "S06",
+   "service.owner",
+   "T03"
+  ],
+  [
+   "S06",
+   "service.runtime",
+   "Go 1.20"
+  ],
+  [
+   "S06",
+   "service.database",
+   "MySQL 5.7"
+  ],
+  [
+   "S06",
+   "service.depends",
+   "S02"
+  ],
+  [
+   "S07",
+   "service.owner",
+   "T03"
+  ],
+  [
+   "S07",
+   "service.runtime",
+   "Python 3.8"
+  ],
+  [
+   "S07",
+   "service.depends",
+   "S05"
+  ],
+  [
+   "S08",
+   "service.owner",
+   "T05"
+  ],
+  [
+   "S08",
+   "service.runtime",
+   "Go 1.20"
+  ],
+  [
+   "S08",
+   "service.database",
+   "MySQL 5.7"
+  ],
+  [
+   "S09",
+   "service.owner",
+   "T02"
+  ],
+  [
+   "S09",
+   "service.runtime",
+   "Go 1.22"
+  ],
+  [
+   "S09",
+   "service.database",
+   "PostgreSQL 10"
+  ],
+  [
+   "S10",
+   "service.owner",
+   "T00"
+  ],
+  [
+   "S10",
+   "service.runtime",
+   "Python 3.12"
+  ],
+  [
+   "S10",
+   "service.depends",
+   "S07"
+  ],
+  [
+   "S11",
+   "service.owner",
+   "T04"
+  ],
+  [
+   "S11",
+   "service.runtime",
+   "Python 3.9"
+  ],
+  [
+   "S11",
+   "service.depends",
+   "S07"
+  ],
+  [
+   "S12",
+   "service.owner",
+   "T05"
+  ],
+  [
+   "S12",
+   "service.runtime",
+   "Go 1.20"
+  ],
+  [
+   "S12",
+   "service.database",
+   "MySQL 8.0"
+  ],
+  [
+   "S12",
+   "service.depends",
+   "S04"
+  ],
+  [
+   "S13",
+   "service.owner",
+   "T00"
+  ],
+  [
+   "S13",
+   "service.runtime",
+   "Java 11"
+  ],
+  [
+   "S13",
+   "service.database",
+   "MySQL 5.7"
+  ],
+  [
+   "S13",
+   "service.depends",
+   "S08"
+  ],
+  [
+   "C00",
+   "client.manager",
+   "P24"
+  ],
+  [
+   "C00",
+   "client.service",
+   "S01"
+  ],
+  [
+   "C01",
+   "client.manager",
+   "P05"
+  ],
+  [
+   "C01",
+   "client.service",
+   "S11"
+  ],
+  [
+   "C02",
+   "client.manager",
+   "P14"
+  ],
+  [
+   "C02",
+   "client.service",
+   "S07"
+  ],
+  [
+   "C03",
+   "client.manager",
+   "P17"
+  ],
+  [
+   "C03",
+   "client.service",
+   "S02"
+  ],
+  [
+   "C04",
+   "client.manager",
+   "P26"
+  ],
+  [
+   "C04",
+   "client.service",
+   "S06"
+  ],
+  [
+   "C05",
+   "client.manager",
+   "P27"
+  ],
+  [
+   "C05",
+   "client.service",
+   "S07"
+  ],
+  [
+   "C06",
+   "client.manager",
+   "P12"
+  ],
+  [
+   "C06",
+   "client.service",
+   "S10"
+  ],
+  [
+   "C07",
+   "client.manager",
+   "P16"
+  ],
+  [
+   "C07",
+   "client.service",
+   "S13"
+  ],
+  [
+   "USER",
+   "user.team",
+   "T01"
+  ],
+  [
+   "USER",
+   "user.home_city",
+   "Yerevan"
+  ],
+  [
+   "USER",
+   "user.parents_city",
+   "Irkutsk"
+  ],
+  [
+   "USER",
+   "user.python",
+   "3.12"
+  ],
+  [
+   "USER",
+   "user.diet",
+   "tree_nut"
+  ]
+ ]
+}

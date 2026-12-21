@@ -1,0 +1,42 @@
+{
+  "train_seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005,
+    5006,
+    5007,
+    5008,
+    5009,
+    5010,
+    5011,
+    5012
+  ],
+  "dev_seed": 8,
+  "test_seeds": [
+    7,
+    17,
+    31
+  ],
+  "train_examples": 8276,
+  "dev_examples": 120,
+  "train_kinds": {
+    "answer": 1794,
+    "irrelevant": 1168,
+    "step": 3169,
+    "bridge": 1563,
+    "negative": 582
+  },
+  "test_name_overlap": 0,
+  "steps": 512,
+  "batch_size": 16,
+  "learning_rate": 0.0002,
+  "seed": 42,
+  "base_model": "ckpt_final",
+  "setup_seconds": 3.040926000001491,
+  "warning": "New backbone: old per-fact LoRA bank must not be used without rewriting.",
+  "best_step": 512,
+  "training_seconds": 255.09529179995297,
+  "total_seconds": 289.6932630000083
+}

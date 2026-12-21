@@ -1,0 +1,235 @@
+{
+  "conditions": 37,
+  "rows": 21400,
+  "label_and_correctness_checks": "passed",
+  "gzip_decoding": "passed",
+  "local_raw_files_matched": 37,
+  "planned_lora_kv_identical": {
+    "7": 600,
+    "17": 600
+  },
+  "checked": [
+    {
+      "folder": "controlled_memory",
+      "condition": "both_bm25",
+      "n": 600,
+      "correct": 278
+    },
+    {
+      "folder": "controlled_memory",
+      "condition": "both_multi",
+      "n": 600,
+      "correct": 353
+    },
+    {
+      "folder": "controlled_memory",
+      "condition": "both_oracle",
+      "n": 500,
+      "correct": 288
+    },
+    {
+      "folder": "controlled_memory",
+      "condition": "both_single",
+      "n": 600,
+      "correct": 294
+    },
+    {
+      "folder": "controlled_memory",
+      "condition": "lora_bm25",
+      "n": 600,
+      "correct": 313
+    },
+    {
+      "folder": "controlled_memory",
+      "condition": "lora_multi",
+      "n": 600,
+      "correct": 396
+    },
+    {
+      "folder": "controlled_memory",
+      "condition": "lora_oracle",
+      "n": 500,
+      "correct": 319
+    },
+    {
+      "folder": "controlled_memory",
+      "condition": "lora_single",
+      "n": 600,
+      "correct": 334
+    },
+    {
+      "folder": "controlled_memory",
+      "condition": "text_bm25",
+      "n": 600,
+      "correct": 136
+    },
+    {
+      "folder": "controlled_memory",
+      "condition": "text_multi",
+      "n": 600,
+      "correct": 144
+    },
+    {
+      "folder": "controlled_memory",
+      "condition": "text_oracle",
+      "n": 500,
+      "correct": 53
+    },
+    {
+      "folder": "controlled_memory",
+      "condition": "text_single",
+      "n": 600,
+      "correct": 144
+    },
+    {
+      "folder": "planned_seed7",
+      "condition": "both_planned",
+      "n": 600,
+      "correct": 417
+    },
+    {
+      "folder": "planned_seed7",
+      "condition": "lora_planned",
+      "n": 600,
+      "correct": 451
+    },
+    {
+      "folder": "planned_seed7",
+      "condition": "text_planned",
+      "n": 600,
+      "correct": 116
+    },
+    {
+      "folder": "structured_seed7",
+      "condition": "kv_planned",
+      "n": 600,
+      "correct": 451
+    },
+    {
+      "folder": "trained_paired_seed17",
+      "condition": "both_multi",
+      "n": 600,
+      "correct": 384
+    },
+    {
+      "folder": "trained_paired_seed17",
+      "condition": "both_single",
+      "n": 600,
+      "correct": 319
+    },
+    {
+      "folder": "trained_paired_seed17",
+      "condition": "lora_multi",
+      "n": 600,
+      "correct": 391
+    },
+    {
+      "folder": "trained_paired_seed17",
+      "condition": "lora_oracle",
+      "n": 500,
+      "correct": 310
+    },
+    {
+      "folder": "trained_paired_seed17",
+      "condition": "lora_single",
+      "n": 600,
+      "correct": 334
+    },
+    {
+      "folder": "trained_paired_seed17",
+      "condition": "text_multi",
+      "n": 600,
+      "correct": 297
+    },
+    {
+      "folder": "trained_paired_seed17",
+      "condition": "text_oracle",
+      "n": 500,
+      "correct": 215
+    },
+    {
+      "folder": "trained_paired_seed17",
+      "condition": "text_single",
+      "n": 600,
+      "correct": 297
+    },
+    {
+      "folder": "planned_seed17",
+      "condition": "both_planned",
+      "n": 600,
+      "correct": 406
+    },
+    {
+      "folder": "planned_seed17",
+      "condition": "kv_planned",
+      "n": 600,
+      "correct": 485
+    },
+    {
+      "folder": "planned_seed17",
+      "condition": "lora_planned",
+      "n": 600,
+      "correct": 485
+    },
+    {
+      "folder": "planned_seed17",
+      "condition": "text_planned",
+      "n": 600,
+      "correct": 283
+    },
+    {
+      "folder": "transfer_seed7",
+      "condition": "text_multi",
+      "n": 600,
+      "correct": 293
+    },
+    {
+      "folder": "transfer_seed7",
+      "condition": "text_oracle",
+      "n": 500,
+      "correct": 210
+    },
+    {
+      "folder": "transfer_seed7",
+      "condition": "text_single",
+      "n": 600,
+      "correct": 293
+    },
+    {
+      "folder": "transfer_seed17",
+      "condition": "text_multi",
+      "n": 600,
+      "correct": 297
+    },
+    {
+      "folder": "transfer_seed17",
+      "condition": "text_oracle",
+      "n": 500,
+      "correct": 215
+    },
+    {
+      "folder": "transfer_seed17",
+      "condition": "text_single",
+      "n": 600,
+      "correct": 297
+    },
+    {
+      "folder": "transfer_seed31",
+      "condition": "text_multi",
+      "n": 600,
+      "correct": 310
+    },
+    {
+      "folder": "transfer_seed31",
+      "condition": "text_oracle",
+      "n": 500,
+      "correct": 225
+    },
+    {
+      "folder": "transfer_seed31",
+      "condition": "text_single",
+      "n": 600,
+      "correct": 310
+    }
+  ]
+}

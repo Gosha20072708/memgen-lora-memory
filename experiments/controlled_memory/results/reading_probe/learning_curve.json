@@ -1,0 +1,3760 @@
+{
+  "best_step": 512,
+  "history": [
+    {
+      "step": 0,
+      "training_seconds": 0.0,
+      "n": 120,
+      "accuracy": 0.475,
+      "loss": 1.1493490962311625,
+      "by_kind": {
+        "answer": {
+          "n": 24,
+          "accuracy": 0.0
+        },
+        "bridge": {
+          "n": 24,
+          "accuracy": 0.7083333333333334
+        },
+        "irrelevant": {
+          "n": 24,
+          "accuracy": 0.7083333333333334
+        },
+        "negative": {
+          "n": 24,
+          "accuracy": 0.9166666666666666
+        },
+        "step": {
+          "n": 24,
+          "accuracy": 0.041666666666666664
+        }
+      },
+      "predictions": [
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: Irkutsk",
+          "target": "Answer: Dubai"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Answer: Bridor"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: Yerevan",
+          "target": "Answer: Yekaterinburg"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Answer: Lirzel Branane"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Answer: Erybri"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Answer: Dranov Palov"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Answer: Jensol Dalard"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Answer: Python 3.12"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Answer: peanut allergy"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Answer: Bridor"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Answer: DevOps engineer"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Answer: Python 3.8"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Answer: Singapore"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Answer: Kesnov Kenski"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Answer: Kesnov Kesane"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Answer: Lirzel Branane"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Answer: account manager"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: Gilfyr Cyris",
+          "target": "Answer: Rixfal Cyrov"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: #brilum-dev",
+          "target": "Answer: #tridra-team"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Answer: designer"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: Yekaterinburg",
+          "target": "Answer: Krasnoyarsk"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: Yekaterinburg",
+          "target": "Answer: Buenos Aires"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Answer: Tridra"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Answer: peanut allergy"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: yes",
+          "target": "Answer: yes"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: no",
+          "target": "Answer: no"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: yes",
+          "target": "Answer: yes"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: yes",
+          "target": "Answer: yes"
+        },
+        {
+          "kind": "bridge",
+          "ok": false,
+          "pred": "Answer: 13:00",
+          "target": "Answer: 15:00"
+        },
+        {
+          "kind": "bridge",
+          "ok": false,
+          "pred": "Answer: 13:00",
+          "target": "Answer: 14:00"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: no",
+          "target": "Answer: no"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: no",
+          "target": "Answer: no"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: no",
+          "target": "Answer: no"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: yes",
+          "target": "Answer: yes"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: yes",
+          "target": "Answer: yes"
+        },
+        {
+          "kind": "bridge",
+          "ok": false,
+          "pred": "Answer: 19:00",
+          "target": "Answer: 17:00"
+        },
+        {
+          "kind": "bridge",
+          "ok": false,
+          "pred": "Answer: 13:00",
+          "target": "Answer: 12:00"
+        },
+        {
+          "kind": "bridge",
+          "ok": false,
+          "pred": "Answer: 19:00",
+          "target": "Answer: 18:00"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: yes",
+          "target": "Answer: yes"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: yes",
+          "target": "Answer: yes"
+        },
+        {
+          "kind": "bridge",
+          "ok": false,
+          "pred": "Answer: 01:00",
+          "target": "Answer: 02:00"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: yes",
+          "target": "Answer: yes"
+        },
+        {
+          "kind": "bridge",
+          "ok": false,
+          "pred": "Answer: 14:00",
+          "target": "Answer: 15:00"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: 22:00",
+          "target": "Answer: 22:00"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: no",
+          "target": "Answer: no"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: 22:00",
+          "target": "Answer: 22:00"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: yes",
+          "target": "Answer: yes"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: 01:00",
+          "target": "Answer: 01:00"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Steps: unknown\n",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Steps: unknown\n",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Steps: Wexdra >",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Steps: Bangkok\n",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Steps: Morfyr >",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Steps: peanut allergy\n",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Steps: falvar-auth >",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": false,
+          "pred": "Steps: Dalpyr >",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": false,
+          "pred": "Answer: #torlum-eng",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Steps: Python 3.11\n"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Steps: tree nut allergy\n"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": "Steps: Jenkes\n",
+          "target": "Steps: Tridra\n"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: MySQL 5.6\n",
+          "target": "Steps: MySQL 5.6\n"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": "Steps: Jenkes >",
+          "target": "Steps: Tridra >"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": "Steps: ilmcreo-auth >",
+          "target": "Steps: rixgro-worker >"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Steps: tree nut allergy\n"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Steps: Python 3.11\n"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": " unknown >",
+          "target": " Fyrlum Relane >"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Steps: Omsk\n"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": "Steps: Pextri Groov >",
+          "target": "Steps: Tridra >"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": "Steps: peanut allergy\n",
+          "target": "Steps: shellfish allergy\n"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Steps: Omsk\n"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": "Steps: unknown\n",
+          "target": "Steps: Python 3.11\n"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": "Steps: Lirrel Bank is handled by account manager Gilfyr Cyris Jorhal Kenov\n",
+          "target": "Steps: Tridra >"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": "Steps: lactose intolerance\n",
+          "target": "Steps: vegetarian\n"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": "Steps: Node.js 14\n",
+          "target": "Steps: Java 8\n"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": "Steps: lactose intolerance\n",
+          "target": "Steps: vegetarian\n"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": "Steps: lactose intolerance\n",
+          "target": "Steps: peanut allergy\n"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": " unknown Dorsen\n",
+          "target": " Novulm Galane\n"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": " unknown\n",
+          "target": " Dranov Palov\n"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Steps: tree nut allergy\n"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": "Steps: unknown >",
+          "target": "Steps: Fyrlum Relane >"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Steps: tree nut allergy\n"
+        }
+      ]
+    },
+    {
+      "step": 64,
+      "training_seconds": 32.61685310001485,
+      "n": 120,
+      "accuracy": 0.5666666666666667,
+      "loss": 0.7476021526381373,
+      "by_kind": {
+        "answer": {
+          "n": 24,
+          "accuracy": 0.20833333333333334
+        },
+        "bridge": {
+          "n": 24,
+          "accuracy": 0.7083333333333334
+        },
+        "irrelevant": {
+          "n": 24,
+          "accuracy": 0.4166666666666667
+        },
+        "negative": {
+          "n": 24,
+          "accuracy": 1.0
+        },
+        "step": {
+          "n": 24,
+          "accuracy": 0.5
+        }
+      },
+      "predictions": [
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: Baku",
+          "target": "Answer: Dubai"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Answer: Bridor"
+        },
+        {
+          "kind": "answer",
+          "ok": true,
+          "pred": "Answer: Yekaterinburg",
+          "target": "Answer: Yekaterinburg"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: Pyrwyn Nyrard",
+          "target": "Answer: Lirzel Branane"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Answer: Erybri"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Answer: Dranov Palov"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Answer: Jensol Dalard"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: Python 3.10",
+          "target": "Answer: Python 3.12"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: shellfish allergy",
+          "target": "Answer: peanut allergy"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Answer: Bridor"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Answer: DevOps engineer"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: Python 3.10",
+          "target": "Answer: Python 3.8"
+        },
+        {
+          "kind": "answer",
+          "ok": true,
+          "pred": "Answer: Singapore",
+          "target": "Answer: Singapore"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Answer: Kesnov Kenski"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: Briwyn Nyrard",
+          "target": "Answer: Kesnov Kesane"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: Briwyn Nyrard",
+          "target": "Answer: Lirzel Branane"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Answer: account manager"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: Lirrelrel-auth",
+          "target": "Answer: Rixfal Cyrov"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: #wynhal-dev",
+          "target": "Answer: #tridra-team"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Answer: designer"
+        },
+        {
+          "kind": "answer",
+          "ok": true,
+          "pred": "Answer: Krasnoyarsk",
+          "target": "Answer: Krasnoyarsk"
+        },
+        {
+          "kind": "answer",
+          "ok": true,
+          "pred": "Answer: Buenos Aires",
+          "target": "Answer: Buenos Aires"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Answer: Tridra"
+        },
+        {
+          "kind": "answer",
+          "ok": true,
+          "pred": "Answer: peanut allergy",
+          "target": "Answer: peanut allergy"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: yes",
+          "target": "Answer: yes"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: no",
+          "target": "Answer: no"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: yes",
+          "target": "Answer: yes"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: yes",
+          "target": "Answer: yes"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: 15:00",
+          "target": "Answer: 15:00"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: 14:00",
+          "target": "Answer: 14:00"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: no",
+          "target": "Answer: no"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: no",
+          "target": "Answer: no"
+        },
+        {
+          "kind": "bridge",
+          "ok": false,
+          "pred": "Answer: yes",
+          "target": "Answer: no"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: yes",
+          "target": "Answer: yes"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: yes",
+          "target": "Answer: yes"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: 17:00",
+          "target": "Answer: 17:00"
+        },
+        {
+          "kind": "bridge",
+          "ok": false,
+          "pred": "Answer: 13:00",
+          "target": "Answer: 12:00"
+        },
+        {
+          "kind": "bridge",
+          "ok": false,
+          "pred": "Answer: 19:00",
+          "target": "Answer: 18:00"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: yes",
+          "target": "Answer: yes"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: yes",
+          "target": "Answer: yes"
+        },
+        {
+          "kind": "bridge",
+          "ok": false,
+          "pred": "Answer: 03:00",
+          "target": "Answer: 02:00"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: yes",
+          "target": "Answer: yes"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: 15:00",
+          "target": "Answer: 15:00"
+        },
+        {
+          "kind": "bridge",
+          "ok": false,
+          "pred": "Answer: 23:00",
+          "target": "Answer: 22:00"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: no",
+          "target": "Answer: no"
+        },
+        {
+          "kind": "bridge",
+          "ok": false,
+          "pred": "Answer: 23:00",
+          "target": "Answer: 22:00"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: yes",
+          "target": "Answer: yes"
+        },
+        {
+          "kind": "bridge",
+          "ok": false,
+          "pred": "Answer: 03:00",
+          "target": "Answer: 01:00"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Steps: Lirbri\n",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Steps: Singapore\n",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Steps: cyrwyn-billing >",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Steps: Singapore\n",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Steps: Python 3.9\n",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Steps: Wexdra >",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Steps: Singapore\n",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Steps: Bangkok\n",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Steps: Malwyn\n",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Steps: Morfyr\n",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Steps: peanut allergy\n",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Steps: cyrwyn-auth >",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Steps: Shanghai\n",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Steps: Singapore\n",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": "Steps: Python 3.10\n",
+          "target": "Steps: Python 3.11\n"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: tree nut allergy\n",
+          "target": "Steps: tree nut allergy\n"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": "Steps: Malwyn\n",
+          "target": "Steps: Tridra\n"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: MySQL 5.6\n",
+          "target": "Steps: MySQL 5.6\n"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": "Steps: Kesfal >",
+          "target": "Steps: Tridra >"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": "Steps: cyrvar-worker >",
+          "target": "Steps: rixgro-worker >"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: tree nut allergy\n",
+          "target": "Steps: tree nut allergy\n"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Steps: Python 3.11\n"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": " Briwyn >",
+          "target": " Fyrlum Relane >"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: Omsk\n",
+          "target": "Steps: Omsk\n"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": "Steps: > Sarvar >",
+          "target": "Steps: Tridra >"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: shellfish allergy\n",
+          "target": "Steps: shellfish allergy\n"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: Omsk\n",
+          "target": "Steps: Omsk\n"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": "Steps: Python 3.10\n",
+          "target": "Steps: Python 3.11\n"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": "Steps: Dalvar >",
+          "target": "Steps: Tridra >"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: vegetarian\n",
+          "target": "Steps: vegetarian\n"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: Java 8\n",
+          "target": "Steps: Java 8\n"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: vegetarian\n",
+          "target": "Steps: vegetarian\n"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: peanut allergy\n",
+          "target": "Steps: peanut allergy\n"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": " Briwyn >",
+          "target": " Novulm Galane\n"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": " Pyrbran Nyrard\n",
+          "target": " Dranov Palov\n"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: tree nut allergy\n",
+          "target": "Steps: tree nut allergy\n"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": "Steps: Brivar Nyrard >",
+          "target": "Steps: Fyrlum Relane >"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: tree nut allergy\n",
+          "target": "Steps: tree nut allergy\n"
+        }
+      ]
+    },
+    {
+      "step": 128,
+      "training_seconds": 73.46317829997861,
+      "n": 120,
+      "accuracy": 0.6,
+      "loss": 0.7214252585545182,
+      "by_kind": {
+        "answer": {
+          "n": 24,
+          "accuracy": 0.4166666666666667
+        },
+        "bridge": {
+          "n": 24,
+          "accuracy": 0.7916666666666666
+        },
+        "irrelevant": {
+          "n": 24,
+          "accuracy": 0.3333333333333333
+        },
+        "negative": {
+          "n": 24,
+          "accuracy": 0.875
+        },
+        "step": {
+          "n": 24,
+          "accuracy": 0.5833333333333334
+        }
+      },
+      "predictions": [
+        {
+          "kind": "answer",
+          "ok": true,
+          "pred": "Answer: Dubai",
+          "target": "Answer: Dubai"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Answer: Bridor"
+        },
+        {
+          "kind": "answer",
+          "ok": true,
+          "pred": "Answer: Yekaterinburg",
+          "target": "Answer: Yekaterinburg"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: Pyrgal Lirur",
+          "target": "Answer: Lirzel Branane"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Answer: Erybri"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Answer: Dranov Palov"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Answer: Jensol Dalard"
+        },
+        {
+          "kind": "answer",
+          "ok": true,
+          "pred": "Answer: Python 3.12",
+          "target": "Answer: Python 3.12"
+        },
+        {
+          "kind": "answer",
+          "ok": true,
+          "pred": "Answer: peanut allergy",
+          "target": "Answer: peanut allergy"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Answer: Bridor"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Answer: DevOps engineer"
+        },
+        {
+          "kind": "answer",
+          "ok": true,
+          "pred": "Answer: Python 3.8",
+          "target": "Answer: Python 3.8"
+        },
+        {
+          "kind": "answer",
+          "ok": true,
+          "pred": "Answer: Singapore",
+          "target": "Answer: Singapore"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Answer: Kesnov Kenski"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: Zorjen Lirur",
+          "target": "Answer: Kesnov Kesane"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: Jorhal Velsen",
+          "target": "Answer: Lirzel Branane"
+        },
+        {
+          "kind": "answer",
+          "ok": true,
+          "pred": "Answer: account manager",
+          "target": "Answer: account manager"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: Jorhal Velsen",
+          "target": "Answer: Rixfal Cyrov"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: #galgal-team",
+          "target": "Answer: #tridra-team"
+        },
+        {
+          "kind": "answer",
+          "ok": true,
+          "pred": "Answer: designer",
+          "target": "Answer: designer"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: Shanghai",
+          "target": "Answer: Krasnoyarsk"
+        },
+        {
+          "kind": "answer",
+          "ok": true,
+          "pred": "Answer: Buenos Aires",
+          "target": "Answer: Buenos Aires"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Answer: Tridra"
+        },
+        {
+          "kind": "answer",
+          "ok": true,
+          "pred": "Answer: peanut allergy",
+          "target": "Answer: peanut allergy"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: yes",
+          "target": "Answer: yes"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: no",
+          "target": "Answer: no"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: yes",
+          "target": "Answer: yes"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: yes",
+          "target": "Answer: yes"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: 15:00",
+          "target": "Answer: 15:00"
+        },
+        {
+          "kind": "bridge",
+          "ok": false,
+          "pred": "Answer: 13:00",
+          "target": "Answer: 14:00"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: no",
+          "target": "Answer: no"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: no",
+          "target": "Answer: no"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: no",
+          "target": "Answer: no"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: yes",
+          "target": "Answer: yes"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: yes",
+          "target": "Answer: yes"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: 17:00",
+          "target": "Answer: 17:00"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: 12:00",
+          "target": "Answer: 12:00"
+        },
+        {
+          "kind": "bridge",
+          "ok": false,
+          "pred": "Answer: 19:00",
+          "target": "Answer: 18:00"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: yes",
+          "target": "Answer: yes"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: yes",
+          "target": "Answer: yes"
+        },
+        {
+          "kind": "bridge",
+          "ok": false,
+          "pred": "Answer: 01:00",
+          "target": "Answer: 02:00"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: yes",
+          "target": "Answer: yes"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: 15:00",
+          "target": "Answer: 15:00"
+        },
+        {
+          "kind": "bridge",
+          "ok": false,
+          "pred": "Answer: 23:00",
+          "target": "Answer: 22:00"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: no",
+          "target": "Answer: no"
+        },
+        {
+          "kind": "bridge",
+          "ok": false,
+          "pred": "Answer: 23:00",
+          "target": "Answer: 22:00"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: yes",
+          "target": "Answer: yes"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: 01:00",
+          "target": "Answer: 01:00"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Steps: Kylvar\n",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Answer: Moscow",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Steps: Singapore\n",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Steps: wexcyr-billing >",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Answer: designer",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Steps: Reykjavik\n",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Steps: Python 3.9\n",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Steps: Solgal >",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Steps: Python 3.11\n",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Steps: Bangkok\n",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Steps: Orntam\n",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Steps: Torzel\n",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Steps: peanut allergy\n",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Steps: wexcyr-auth >",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Steps: Vladivostok\n",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Steps: Brisbane\n",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": false,
+          "pred": "Answer: Solhal Solix",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": false,
+          "pred": "Steps: Fenken Torell >",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": false,
+          "pred": "Answer: #galgal-team",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Steps: Python 3.11\n"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: tree nut allergy\n",
+          "target": "Steps: tree nut allergy\n"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": "Steps: Kylvar\n",
+          "target": "Steps: Tridra\n"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: MySQL 5.6\n",
+          "target": "Steps: MySQL 5.6\n"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": "Steps: Kylvar >",
+          "target": "Steps: Tridra >"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": "Steps: wexvar-worker >",
+          "target": "Steps: rixgro-worker >"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: tree nut allergy\n",
+          "target": "Steps: tree nut allergy\n"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: Python 3.11\n",
+          "target": "Steps: Python 3.11\n"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": " Kylgal Bransen\n",
+          "target": " Fyrlum Relane >"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: Omsk\n",
+          "target": "Steps: Omsk\n"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": "Steps: Sarvar >",
+          "target": "Steps: Tridra >"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: shellfish allergy\n",
+          "target": "Steps: shellfish allergy\n"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: Omsk\n",
+          "target": "Steps: Omsk\n"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: Python 3.11\n",
+          "target": "Steps: Python 3.11\n"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": "Steps: lactose intolerance\n",
+          "target": "Steps: Tridra >"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: vegetarian\n",
+          "target": "Steps: vegetarian\n"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: Java 8\n",
+          "target": "Steps: Java 8\n"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: vegetarian\n",
+          "target": "Steps: vegetarian\n"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: peanut allergy\n",
+          "target": "Steps: peanut allergy\n"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": " Vexwyn >",
+          "target": " Novulm Galane\n"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": " Kylgal Lirur\n",
+          "target": " Dranov Palov\n"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: tree nut allergy\n",
+          "target": "Steps: tree nut allergy\n"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": "Steps: Kylbran Bransen >",
+          "target": "Steps: Fyrlum Relane >"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: tree nut allergy\n",
+          "target": "Steps: tree nut allergy\n"
+        }
+      ]
+    },
+    {
+      "step": 256,
+      "training_seconds": 147.88771420001285,
+      "n": 120,
+      "accuracy": 0.6166666666666667,
+      "loss": 0.7670831214636564,
+      "by_kind": {
+        "answer": {
+          "n": 24,
+          "accuracy": 0.5
+        },
+        "bridge": {
+          "n": 24,
+          "accuracy": 0.75
+        },
+        "irrelevant": {
+          "n": 24,
+          "accuracy": 0.3333333333333333
+        },
+        "negative": {
+          "n": 24,
+          "accuracy": 0.875
+        },
+        "step": {
+          "n": 24,
+          "accuracy": 0.625
+        }
+      },
+      "predictions": [
+        {
+          "kind": "answer",
+          "ok": true,
+          "pred": "Answer: Dubai",
+          "target": "Answer: Dubai"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Answer: Bridor"
+        },
+        {
+          "kind": "answer",
+          "ok": true,
+          "pred": "Answer: Yekaterinburg",
+          "target": "Answer: Yekaterinburg"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: Jorhal Velsen",
+          "target": "Answer: Lirzel Branane"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Answer: Erybri"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Answer: Dranov Palov"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Answer: Jensol Dalard"
+        },
+        {
+          "kind": "answer",
+          "ok": true,
+          "pred": "Answer: Python 3.12",
+          "target": "Answer: Python 3.12"
+        },
+        {
+          "kind": "answer",
+          "ok": true,
+          "pred": "Answer: peanut allergy",
+          "target": "Answer: peanut allergy"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Answer: Bridor"
+        },
+        {
+          "kind": "answer",
+          "ok": true,
+          "pred": "Answer: DevOps engineer",
+          "target": "Answer: DevOps engineer"
+        },
+        {
+          "kind": "answer",
+          "ok": true,
+          "pred": "Answer: Python 3.8",
+          "target": "Answer: Python 3.8"
+        },
+        {
+          "kind": "answer",
+          "ok": true,
+          "pred": "Answer: Singapore",
+          "target": "Answer: Singapore"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Answer: Kesnov Kenski"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: Emsquo Fyrard",
+          "target": "Answer: Kesnov Kesane"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: Jorhal Velsen",
+          "target": "Answer: Lirzel Branane"
+        },
+        {
+          "kind": "answer",
+          "ok": true,
+          "pred": "Answer: account manager",
+          "target": "Answer: account manager"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: Zorquo Fyrard",
+          "target": "Answer: Rixfal Cyrov"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: #ilmsev-team",
+          "target": "Answer: #tridra-team"
+        },
+        {
+          "kind": "answer",
+          "ok": true,
+          "pred": "Answer: designer",
+          "target": "Answer: designer"
+        },
+        {
+          "kind": "answer",
+          "ok": true,
+          "pred": "Answer: Krasnoyarsk",
+          "target": "Answer: Krasnoyarsk"
+        },
+        {
+          "kind": "answer",
+          "ok": true,
+          "pred": "Answer: Buenos Aires",
+          "target": "Answer: Buenos Aires"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Answer: Tridra"
+        },
+        {
+          "kind": "answer",
+          "ok": true,
+          "pred": "Answer: peanut allergy",
+          "target": "Answer: peanut allergy"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: yes",
+          "target": "Answer: yes"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: no",
+          "target": "Answer: no"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: yes",
+          "target": "Answer: yes"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: yes",
+          "target": "Answer: yes"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: 15:00",
+          "target": "Answer: 15:00"
+        },
+        {
+          "kind": "bridge",
+          "ok": false,
+          "pred": "Answer: 15:00",
+          "target": "Answer: 14:00"
+        },
+        {
+          "kind": "bridge",
+          "ok": false,
+          "pred": "Answer: yes",
+          "target": "Answer: no"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: no",
+          "target": "Answer: no"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: no",
+          "target": "Answer: no"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: yes",
+          "target": "Answer: yes"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: yes",
+          "target": "Answer: yes"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: 17:00",
+          "target": "Answer: 17:00"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: 12:00",
+          "target": "Answer: 12:00"
+        },
+        {
+          "kind": "bridge",
+          "ok": false,
+          "pred": "Answer: 17:00",
+          "target": "Answer: 18:00"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: yes",
+          "target": "Answer: yes"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: yes",
+          "target": "Answer: yes"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: 02:00",
+          "target": "Answer: 02:00"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: yes",
+          "target": "Answer: yes"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: 15:00",
+          "target": "Answer: 15:00"
+        },
+        {
+          "kind": "bridge",
+          "ok": false,
+          "pred": "Answer: 23:00",
+          "target": "Answer: 22:00"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: no",
+          "target": "Answer: no"
+        },
+        {
+          "kind": "bridge",
+          "ok": false,
+          "pred": "Answer: 23:00",
+          "target": "Answer: 22:00"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: yes",
+          "target": "Answer: yes"
+        },
+        {
+          "kind": "bridge",
+          "ok": false,
+          "pred": "Answer: 02:00",
+          "target": "Answer: 01:00"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Steps: Kylvar\n",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Answer: Moscow",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Steps: Python 3.11\n",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Steps: qirwyn-billing >",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Answer: team lead",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Steps: Omsk\n",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Steps: Python 3.9\n",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Steps: unknown\n",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Steps: Python 3.11\n",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Steps: Bangkok\n",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Steps: lactose intolerance\n",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Steps: Torzel\n",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Steps: peanut allergy\n",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Steps: qirwyn-sync >",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Steps: Vladivostok\n",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Steps: Brisbane\n",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": false,
+          "pred": "Steps: Rixdal Korov\n",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": false,
+          "pred": "Steps: Rixgal\n",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": false,
+          "pred": "Steps: Wynzel\n",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: Python 3.11\n",
+          "target": "Steps: Python 3.11\n"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: tree nut allergy\n",
+          "target": "Steps: tree nut allergy\n"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Steps: Tridra\n"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: MySQL 5.6\n",
+          "target": "Steps: MySQL 5.6\n"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": "Steps: Wynzel >",
+          "target": "Steps: Tridra >"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": "Steps: qirpyr-worker >",
+          "target": "Steps: rixgro-worker >"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: tree nut allergy\n",
+          "target": "Steps: tree nut allergy\n"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: Python 3.11\n",
+          "target": "Steps: Python 3.11\n"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": " Emsquo Fyrard >",
+          "target": " Fyrlum Relane >"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: Omsk\n",
+          "target": "Steps: Omsk\n"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": "Steps: Sarwyn >",
+          "target": "Steps: Tridra >"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: shellfish allergy\n",
+          "target": "Steps: shellfish allergy\n"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: Omsk\n",
+          "target": "Steps: Omsk\n"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: Python 3.11\n",
+          "target": "Steps: Python 3.11\n"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": "Steps: Wexquo >",
+          "target": "Steps: Tridra >"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: vegetarian\n",
+          "target": "Steps: vegetarian\n"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: Java 8\n",
+          "target": "Steps: Java 8\n"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: vegetarian\n",
+          "target": "Steps: vegetarian\n"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: peanut allergy\n",
+          "target": "Steps: peanut allergy\n"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": " Vexwyn >",
+          "target": " Novulm Galane\n"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": " Emsquo Fyrard\n",
+          "target": " Dranov Palov\n"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: tree nut allergy\n",
+          "target": "Steps: tree nut allergy\n"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": "Steps: Emsquo Fyrard >",
+          "target": "Steps: Fyrlum Relane >"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: tree nut allergy\n",
+          "target": "Steps: tree nut allergy\n"
+        }
+      ]
+    },
+    {
+      "step": 512,
+      "training_seconds": 255.09529179995297,
+      "n": 120,
+      "accuracy": 0.7333333333333333,
+      "loss": 0.7791102295741439,
+      "by_kind": {
+        "answer": {
+          "n": 24,
+          "accuracy": 0.5
+        },
+        "bridge": {
+          "n": 24,
+          "accuracy": 0.8333333333333334
+        },
+        "irrelevant": {
+          "n": 24,
+          "accuracy": 0.7083333333333334
+        },
+        "negative": {
+          "n": 24,
+          "accuracy": 1.0
+        },
+        "step": {
+          "n": 24,
+          "accuracy": 0.625
+        }
+      },
+      "predictions": [
+        {
+          "kind": "answer",
+          "ok": true,
+          "pred": "Answer: Dubai",
+          "target": "Answer: Dubai"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Answer: Bridor"
+        },
+        {
+          "kind": "answer",
+          "ok": true,
+          "pred": "Answer: Yekaterinburg",
+          "target": "Answer: Yekaterinburg"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: Solzan Korov",
+          "target": "Answer: Lirzel Branane"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Answer: Erybri"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Answer: Dranov Palov"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Answer: Jensol Dalard"
+        },
+        {
+          "kind": "answer",
+          "ok": true,
+          "pred": "Answer: Python 3.12",
+          "target": "Answer: Python 3.12"
+        },
+        {
+          "kind": "answer",
+          "ok": true,
+          "pred": "Answer: peanut allergy",
+          "target": "Answer: peanut allergy"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Answer: Bridor"
+        },
+        {
+          "kind": "answer",
+          "ok": true,
+          "pred": "Answer: DevOps engineer",
+          "target": "Answer: DevOps engineer"
+        },
+        {
+          "kind": "answer",
+          "ok": true,
+          "pred": "Answer: Python 3.8",
+          "target": "Answer: Python 3.8"
+        },
+        {
+          "kind": "answer",
+          "ok": true,
+          "pred": "Answer: Singapore",
+          "target": "Answer: Singapore"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Answer: Kesnov Kenski"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: Zorbex Creois",
+          "target": "Answer: Kesnov Kesane"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: Solzan Korov",
+          "target": "Answer: Lirzel Branane"
+        },
+        {
+          "kind": "answer",
+          "ok": true,
+          "pred": "Answer: account manager",
+          "target": "Answer: account manager"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: Solzan Korov",
+          "target": "Answer: Rixfal Cyrov"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: #rixost-team",
+          "target": "Answer: #tridra-team"
+        },
+        {
+          "kind": "answer",
+          "ok": true,
+          "pred": "Answer: designer",
+          "target": "Answer: designer"
+        },
+        {
+          "kind": "answer",
+          "ok": true,
+          "pred": "Answer: Krasnoyarsk",
+          "target": "Answer: Krasnoyarsk"
+        },
+        {
+          "kind": "answer",
+          "ok": true,
+          "pred": "Answer: Buenos Aires",
+          "target": "Answer: Buenos Aires"
+        },
+        {
+          "kind": "answer",
+          "ok": false,
+          "pred": "Answer: unknown",
+          "target": "Answer: Tridra"
+        },
+        {
+          "kind": "answer",
+          "ok": true,
+          "pred": "Answer: peanut allergy",
+          "target": "Answer: peanut allergy"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: yes",
+          "target": "Answer: yes"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: no",
+          "target": "Answer: no"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: yes",
+          "target": "Answer: yes"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: yes",
+          "target": "Answer: yes"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: 15:00",
+          "target": "Answer: 15:00"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: 14:00",
+          "target": "Answer: 14:00"
+        },
+        {
+          "kind": "bridge",
+          "ok": false,
+          "pred": "Answer: yes",
+          "target": "Answer: no"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: no",
+          "target": "Answer: no"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: no",
+          "target": "Answer: no"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: yes",
+          "target": "Answer: yes"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: yes",
+          "target": "Answer: yes"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: 17:00",
+          "target": "Answer: 17:00"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: 12:00",
+          "target": "Answer: 12:00"
+        },
+        {
+          "kind": "bridge",
+          "ok": false,
+          "pred": "Answer: 17:00",
+          "target": "Answer: 18:00"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: yes",
+          "target": "Answer: yes"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: yes",
+          "target": "Answer: yes"
+        },
+        {
+          "kind": "bridge",
+          "ok": false,
+          "pred": "Answer: 01:00",
+          "target": "Answer: 02:00"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: yes",
+          "target": "Answer: yes"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: 15:00",
+          "target": "Answer: 15:00"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: 22:00",
+          "target": "Answer: 22:00"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: no",
+          "target": "Answer: no"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: 22:00",
+          "target": "Answer: 22:00"
+        },
+        {
+          "kind": "bridge",
+          "ok": false,
+          "pred": "Answer: no",
+          "target": "Answer: yes"
+        },
+        {
+          "kind": "bridge",
+          "ok": true,
+          "pred": "Answer: 01:00",
+          "target": "Answer: 01:00"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Steps: solwyn-billing >",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Steps: Python 3.9\n",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Steps: unknown\n",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Steps: Buenos Aires\n",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Steps: lactose intolerance\n",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Steps: cyrsev-auth >",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": false,
+          "pred": "Steps: Vladivostok\n",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "irrelevant",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "negative",
+          "ok": true,
+          "pred": "Answer: unknown",
+          "target": "Answer: unknown"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: Python 3.11\n",
+          "target": "Steps: Python 3.11\n"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: tree nut allergy\n",
+          "target": "Steps: tree nut allergy\n"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": "Steps: Kylvar\n",
+          "target": "Steps: Tridra\n"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: MySQL 5.6\n",
+          "target": "Steps: MySQL 5.6\n"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": "Steps: Yelpex >",
+          "target": "Steps: Tridra >"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": "Steps: jorpyr-worker >",
+          "target": "Steps: rixgro-worker >"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: tree nut allergy\n",
+          "target": "Steps: tree nut allergy\n"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: Python 3.11\n",
+          "target": "Steps: Python 3.11\n"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": " Malzan >",
+          "target": " Fyrlum Relane >"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: Omsk\n",
+          "target": "Steps: Omsk\n"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": "Steps: Mavsol >",
+          "target": "Steps: Tridra >"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: shellfish allergy\n",
+          "target": "Steps: shellfish allergy\n"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: Omsk\n",
+          "target": "Steps: Omsk\n"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: Python 3.11\n",
+          "target": "Steps: Python 3.11\n"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": "Steps: Yelpex >",
+          "target": "Steps: Tridra >"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: vegetarian\n",
+          "target": "Steps: vegetarian\n"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: Java 8\n",
+          "target": "Steps: Java 8\n"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: vegetarian\n",
+          "target": "Steps: vegetarian\n"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: peanut allergy\n",
+          "target": "Steps: peanut allergy\n"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": " Novzan >",
+          "target": " Novulm Galane\n"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": " Malzan Korov\n",
+          "target": " Dranov Palov\n"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: tree nut allergy\n",
+          "target": "Steps: tree nut allergy\n"
+        },
+        {
+          "kind": "step",
+          "ok": false,
+          "pred": "Steps: Malzan Korov >",
+          "target": "Steps: Fyrlum Relane >"
+        },
+        {
+          "kind": "step",
+          "ok": true,
+          "pred": "Steps: tree nut allergy\n",
+          "target": "Steps: tree nut allergy\n"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "direct/hop1": {
+    "n": 90,
+    "hybrid": 90,
+    "bm25": 90
+  },
+  "paraphrase/hop1": {
+    "n": 90,
+    "hybrid": 72,
+    "bm25": 73
+  },
+  "multihop_2/hop1": {
+    "n": 50,
+    "hybrid": 50,
+    "bm25": 41
+  },
+  "multihop_2/hop2": {
+    "n": 50,
+    "hybrid": 48,
+    "bm25": 21
+  },
+  "multihop_3/hop1": {
+    "n": 40,
+    "hybrid": 40,
+    "bm25": 32
+  },
+  "multihop_3/hop2": {
+    "n": 40,
+    "hybrid": 40,
+    "bm25": 13
+  },
+  "multihop_3/hop3": {
+    "n": 40,
+    "hybrid": 39,
+    "bm25": 8
+  },
+  "multihop_4/hop1": {
+    "n": 30,
+    "hybrid": 30,
+    "bm25": 29
+  },
+  "multihop_4/hop2": {
+    "n": 30,
+    "hybrid": 30,
+    "bm25": 17
+  },
+  "multihop_4/hop3": {
+    "n": 30,
+    "hybrid": 29,
+    "bm25": 9
+  },
+  "multihop_4/hop4": {
+    "n": 30,
+    "hybrid": 28,
+    "bm25": 5
+  },
+  "bridge_named/hop1": {
+    "n": 85,
+    "hybrid": 85,
+    "bm25": 67
+  },
+  "indirect_persona/hop1": {
+    "n": 85,
+    "hybrid": 85,
+    "bm25": 0
+  },
+  "multihop_bridge/hop1": {
+    "n": 30,
+    "hybrid": 30,
+    "bm25": 28
+  },
+  "multihop_bridge/hop2": {
+    "n": 30,
+    "hybrid": 30,
+    "bm25": 9
+  },
+  "multihop_bridge/hop3": {
+    "n": 15,
+    "hybrid": 15,
+    "bm25": 0
+  }
+}

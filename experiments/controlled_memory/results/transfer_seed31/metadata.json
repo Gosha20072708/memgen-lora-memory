@@ -1,0 +1,22 @@
+{
+  "model_sha256": "daf4202dc27b159a2cfd129b25d20e866ff52817485bb1d97d955a18c6ed618a",
+  "bank_sha256": null,
+  "data_sha256": "e7b2f0d9f4d19947a31515b2133013c77b5055b82f345e1e8d037b7bb1e6fb2b",
+  "world_seed": 31,
+  "n_queries": 600,
+  "model_load_seconds": 6.532251900003757,
+  "classifier_fit_seconds": 38.04537989999517,
+  "cpu": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+  "threads": 2,
+  "torch": "2.15.0+cpu",
+  "transformers": "5.27.1",
+  "methods": [
+    "text_single",
+    "text_multi",
+    "text_oracle"
+  ],
+  "content_bytes": 8748,
+  "bank_bytes": 0,
+  "parameters_per_cell": 0,
+  "historical_bank_write_seconds": 0
+}
