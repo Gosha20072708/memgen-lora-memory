@@ -1,0 +1,9 @@
+{
+  "seed": 67,
+  "model_sha256": "98af59bbbe3b2ed4e110b4f8906a4a8c7a09125afe16e47fee629a0e607afca7",
+  "bank_sha256": null,
+  "data_sha256": "e7f846589be50856fa9fd8c8a620e3b977b9cbe9b3089f641414418848ab8f23",
+  "policies": {
+    "control": "73b4b1ce631e6f246d1ebfb558c9be256fab5d31c5027ffb1e66c642b9cc2442"
+  }
+}

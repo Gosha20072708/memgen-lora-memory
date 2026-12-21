@@ -1,0 +1,123 @@
+{
+  "primary": "linear",
+  "dev_macro": 0.8540277777777778,
+  "trials": [
+    {
+      "C": 1,
+      "macro": 0.8151388888888889,
+      "seconds": 5.8393511000003855,
+      "groups": {
+        "seen/direct": {
+          "n": 34,
+          "correct": 34,
+          "acc": 1.0
+        },
+        "write_qa/direct": {
+          "n": 20,
+          "correct": 20,
+          "acc": 1.0
+        },
+        "extra/direct": {
+          "n": 18,
+          "correct": 7,
+          "acc": 0.3888888888888889
+        },
+        "seen/chain2": {
+          "n": 28,
+          "correct": 28,
+          "acc": 1.0
+        },
+        "extra/chain2": {
+          "n": 16,
+          "correct": 9,
+          "acc": 0.5625
+        },
+        "seen/chain3": {
+          "n": 28,
+          "correct": 28,
+          "acc": 1.0
+        },
+        "extra/chain3": {
+          "n": 18,
+          "correct": 9,
+          "acc": 0.5
+        },
+        "seen/chain4": {
+          "n": 18,
+          "correct": 18,
+          "acc": 1.0
+        },
+        "extra/chain4": {
+          "n": 10,
+          "correct": 7,
+          "acc": 0.7
+        },
+        "seen/bridge": {
+          "n": 187,
+          "correct": 187,
+          "acc": 1.0
+        }
+      },
+      "models": 109
+    },
+    {
+      "C": 10,
+      "macro": 0.8540277777777778,
+      "seconds": 5.383346999999958,
+      "groups": {
+        "seen/direct": {
+          "n": 34,
+          "correct": 34,
+          "acc": 1.0
+        },
+        "write_qa/direct": {
+          "n": 20,
+          "correct": 20,
+          "acc": 1.0
+        },
+        "extra/direct": {
+          "n": 18,
+          "correct": 12,
+          "acc": 0.6666666666666666
+        },
+        "seen/chain2": {
+          "n": 28,
+          "correct": 28,
+          "acc": 1.0
+        },
+        "extra/chain2": {
+          "n": 16,
+          "correct": 9,
+          "acc": 0.5625
+        },
+        "seen/chain3": {
+          "n": 28,
+          "correct": 28,
+          "acc": 1.0
+        },
+        "extra/chain3": {
+          "n": 18,
+          "correct": 11,
+          "acc": 0.6111111111111112
+        },
+        "seen/chain4": {
+          "n": 18,
+          "correct": 18,
+          "acc": 1.0
+        },
+        "extra/chain4": {
+          "n": 10,
+          "correct": 7,
+          "acc": 0.7
+        },
+        "seen/bridge": {
+          "n": 187,
+          "correct": 187,
+          "acc": 1.0
+        }
+      },
+      "models": 109
+    }
+  ],
+  "caveat": "Exploratory after initial GRU test; no held test labels used for fit/selection. Fresh world 59 is additional confirmation."
+}

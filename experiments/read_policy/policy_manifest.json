@@ -1,0 +1,25 @@
+{
+  "files": [
+    {
+      "path": "runs/read_policy/seen/policy.pt",
+      "sha256": "8675f370bf326287a8009a13758f5ca65eb0d57389a2d4ced32c97aff8863d08",
+      "bytes": 785817
+    },
+    {
+      "path": "runs/read_policy/augmented/policy.pt",
+      "sha256": "e8d42aaedb5af4e24b20ad88748338af165d58616b1617ddae9093b206e7eb77",
+      "bytes": 785817
+    },
+    {
+      "path": "runs/read_policy/linear/policy.joblib",
+      "sha256": "4e9565053d00f5ef8f96f769abd7b1d79a92103255274d1fb9a29a290c313fce",
+      "bytes": 6176834
+    },
+    {
+      "path": "runs/read_policy/control/policy.joblib",
+      "sha256": "73b4b1ce631e6f246d1ebfb558c9be256fab5d31c5027ffb1e66c642b9cc2442",
+      "bytes": 3055871
+    }
+  ],
+  "primary": "augmented"
+}
