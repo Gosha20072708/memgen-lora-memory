@@ -1,0 +1,244 @@
+{
+  "primary": "control",
+  "dev_macro": 0.9430555555555555,
+  "trials": [
+    {
+      "C": 1,
+      "class_weight": null,
+      "macro": 0.9027777777777779,
+      "seconds": 2.5415600999999697,
+      "groups": {
+        "seen/direct": {
+          "n": 34,
+          "correct": 34,
+          "acc": 1.0
+        },
+        "write_qa/direct": {
+          "n": 20,
+          "correct": 20,
+          "acc": 1.0
+        },
+        "extra/direct": {
+          "n": 18,
+          "correct": 9,
+          "acc": 0.5
+        },
+        "seen/chain2": {
+          "n": 28,
+          "correct": 28,
+          "acc": 1.0
+        },
+        "extra/chain2": {
+          "n": 16,
+          "correct": 12,
+          "acc": 0.75
+        },
+        "seen/chain3": {
+          "n": 28,
+          "correct": 28,
+          "acc": 1.0
+        },
+        "extra/chain3": {
+          "n": 18,
+          "correct": 14,
+          "acc": 0.7777777777777778
+        },
+        "seen/chain4": {
+          "n": 18,
+          "correct": 18,
+          "acc": 1.0
+        },
+        "extra/chain4": {
+          "n": 10,
+          "correct": 10,
+          "acc": 1.0
+        },
+        "seen/bridge": {
+          "n": 187,
+          "correct": 187,
+          "acc": 1.0
+        }
+      },
+      "models": 109
+    },
+    {
+      "C": 10,
+      "class_weight": null,
+      "macro": 0.9194444444444445,
+      "seconds": 2.914679200000137,
+      "groups": {
+        "seen/direct": {
+          "n": 34,
+          "correct": 34,
+          "acc": 1.0
+        },
+        "write_qa/direct": {
+          "n": 20,
+          "correct": 20,
+          "acc": 1.0
+        },
+        "extra/direct": {
+          "n": 18,
+          "correct": 12,
+          "acc": 0.6666666666666666
+        },
+        "seen/chain2": {
+          "n": 28,
+          "correct": 28,
+          "acc": 1.0
+        },
+        "extra/chain2": {
+          "n": 16,
+          "correct": 12,
+          "acc": 0.75
+        },
+        "seen/chain3": {
+          "n": 28,
+          "correct": 28,
+          "acc": 1.0
+        },
+        "extra/chain3": {
+          "n": 18,
+          "correct": 14,
+          "acc": 0.7777777777777778
+        },
+        "seen/chain4": {
+          "n": 18,
+          "correct": 18,
+          "acc": 1.0
+        },
+        "extra/chain4": {
+          "n": 10,
+          "correct": 10,
+          "acc": 1.0
+        },
+        "seen/bridge": {
+          "n": 187,
+          "correct": 187,
+          "acc": 1.0
+        }
+      },
+      "models": 109
+    },
+    {
+      "C": 1,
+      "class_weight": "balanced",
+      "macro": 0.9430555555555555,
+      "seconds": 6.448026999999911,
+      "groups": {
+        "seen/direct": {
+          "n": 34,
+          "correct": 34,
+          "acc": 1.0
+        },
+        "write_qa/direct": {
+          "n": 20,
+          "correct": 20,
+          "acc": 1.0
+        },
+        "extra/direct": {
+          "n": 18,
+          "correct": 14,
+          "acc": 0.7777777777777778
+        },
+        "seen/chain2": {
+          "n": 28,
+          "correct": 28,
+          "acc": 1.0
+        },
+        "extra/chain2": {
+          "n": 16,
+          "correct": 14,
+          "acc": 0.875
+        },
+        "seen/chain3": {
+          "n": 28,
+          "correct": 28,
+          "acc": 1.0
+        },
+        "extra/chain3": {
+          "n": 18,
+          "correct": 14,
+          "acc": 0.7777777777777778
+        },
+        "seen/chain4": {
+          "n": 18,
+          "correct": 18,
+          "acc": 1.0
+        },
+        "extra/chain4": {
+          "n": 10,
+          "correct": 10,
+          "acc": 1.0
+        },
+        "seen/bridge": {
+          "n": 187,
+          "correct": 187,
+          "acc": 1.0
+        }
+      },
+      "models": 109
+    },
+    {
+      "C": 10,
+      "class_weight": "balanced",
+      "macro": 0.9368055555555556,
+      "seconds": 6.135691400000269,
+      "groups": {
+        "seen/direct": {
+          "n": 34,
+          "correct": 34,
+          "acc": 1.0
+        },
+        "write_qa/direct": {
+          "n": 20,
+          "correct": 20,
+          "acc": 1.0
+        },
+        "extra/direct": {
+          "n": 18,
+          "correct": 14,
+          "acc": 0.7777777777777778
+        },
+        "seen/chain2": {
+          "n": 28,
+          "correct": 28,
+          "acc": 1.0
+        },
+        "extra/chain2": {
+          "n": 16,
+          "correct": 13,
+          "acc": 0.8125
+        },
+        "seen/chain3": {
+          "n": 28,
+          "correct": 28,
+          "acc": 1.0
+        },
+        "extra/chain3": {
+          "n": 18,
+          "correct": 14,
+          "acc": 0.7777777777777778
+        },
+        "seen/chain4": {
+          "n": 18,
+          "correct": 18,
+          "acc": 1.0
+        },
+        "extra/chain4": {
+          "n": 10,
+          "correct": 10,
+          "acc": 1.0
+        },
+        "seen/bridge": {
+          "n": 187,
+          "correct": 187,
+          "acc": 1.0
+        }
+      },
+      "models": 109
+    }
+  ],
+  "criterion": "macro exact READ/ANSWER/BRIDGE decisions on correct dev histories; existing addresser unchanged",
+  "caveat": "Exploratory after initial tests. Fresh KV world 67 not used before selection."
+}

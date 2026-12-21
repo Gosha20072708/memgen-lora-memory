@@ -1,0 +1,244 @@
+{
+  "history": [
+    {
+      "step": 100,
+      "training_seconds": 17.664141300001575,
+      "macro": 0.5901069518716577,
+      "groups": {
+        "seen/direct": {
+          "n": 34,
+          "correct": 33,
+          "acc": 0.9705882352941176
+        },
+        "write_qa/direct": {
+          "n": 20,
+          "correct": 20,
+          "acc": 1.0
+        },
+        "extra/direct": {
+          "n": 18,
+          "correct": 0,
+          "acc": 0.0
+        },
+        "seen/chain2": {
+          "n": 28,
+          "correct": 28,
+          "acc": 1.0
+        },
+        "extra/chain2": {
+          "n": 16,
+          "correct": 0,
+          "acc": 0.0
+        },
+        "seen/chain3": {
+          "n": 28,
+          "correct": 28,
+          "acc": 1.0
+        },
+        "extra/chain3": {
+          "n": 18,
+          "correct": 0,
+          "acc": 0.0
+        },
+        "seen/chain4": {
+          "n": 18,
+          "correct": 18,
+          "acc": 1.0
+        },
+        "extra/chain4": {
+          "n": 10,
+          "correct": 0,
+          "acc": 0.0
+        },
+        "seen/bridge": {
+          "n": 187,
+          "correct": 174,
+          "acc": 0.93048128342246
+        }
+      },
+      "correct": 301,
+      "n": 377
+    },
+    {
+      "step": 300,
+      "training_seconds": 52.81069820000266,
+      "macro": 0.6055555555555555,
+      "groups": {
+        "seen/direct": {
+          "n": 34,
+          "correct": 34,
+          "acc": 1.0
+        },
+        "write_qa/direct": {
+          "n": 20,
+          "correct": 20,
+          "acc": 1.0
+        },
+        "extra/direct": {
+          "n": 18,
+          "correct": 1,
+          "acc": 0.05555555555555555
+        },
+        "seen/chain2": {
+          "n": 28,
+          "correct": 28,
+          "acc": 1.0
+        },
+        "extra/chain2": {
+          "n": 16,
+          "correct": 0,
+          "acc": 0.0
+        },
+        "seen/chain3": {
+          "n": 28,
+          "correct": 28,
+          "acc": 1.0
+        },
+        "extra/chain3": {
+          "n": 18,
+          "correct": 0,
+          "acc": 0.0
+        },
+        "seen/chain4": {
+          "n": 18,
+          "correct": 18,
+          "acc": 1.0
+        },
+        "extra/chain4": {
+          "n": 10,
+          "correct": 0,
+          "acc": 0.0
+        },
+        "seen/bridge": {
+          "n": 187,
+          "correct": 187,
+          "acc": 1.0
+        }
+      },
+      "correct": 316,
+      "n": 377
+    },
+    {
+      "step": 700,
+      "training_seconds": 113.63590920000206,
+      "macro": 0.6055555555555555,
+      "groups": {
+        "seen/direct": {
+          "n": 34,
+          "correct": 34,
+          "acc": 1.0
+        },
+        "write_qa/direct": {
+          "n": 20,
+          "correct": 20,
+          "acc": 1.0
+        },
+        "extra/direct": {
+          "n": 18,
+          "correct": 1,
+          "acc": 0.05555555555555555
+        },
+        "seen/chain2": {
+          "n": 28,
+          "correct": 28,
+          "acc": 1.0
+        },
+        "extra/chain2": {
+          "n": 16,
+          "correct": 0,
+          "acc": 0.0
+        },
+        "seen/chain3": {
+          "n": 28,
+          "correct": 28,
+          "acc": 1.0
+        },
+        "extra/chain3": {
+          "n": 18,
+          "correct": 0,
+          "acc": 0.0
+        },
+        "seen/chain4": {
+          "n": 18,
+          "correct": 18,
+          "acc": 1.0
+        },
+        "extra/chain4": {
+          "n": 10,
+          "correct": 0,
+          "acc": 0.0
+        },
+        "seen/bridge": {
+          "n": 187,
+          "correct": 187,
+          "acc": 1.0
+        }
+      },
+      "correct": 316,
+      "n": 377
+    },
+    {
+      "step": 1500,
+      "training_seconds": 251.90147499999875,
+      "macro": 0.6055555555555555,
+      "groups": {
+        "seen/direct": {
+          "n": 34,
+          "correct": 34,
+          "acc": 1.0
+        },
+        "write_qa/direct": {
+          "n": 20,
+          "correct": 20,
+          "acc": 1.0
+        },
+        "extra/direct": {
+          "n": 18,
+          "correct": 1,
+          "acc": 0.05555555555555555
+        },
+        "seen/chain2": {
+          "n": 28,
+          "correct": 28,
+          "acc": 1.0
+        },
+        "extra/chain2": {
+          "n": 16,
+          "correct": 0,
+          "acc": 0.0
+        },
+        "seen/chain3": {
+          "n": 28,
+          "correct": 28,
+          "acc": 1.0
+        },
+        "extra/chain3": {
+          "n": 18,
+          "correct": 0,
+          "acc": 0.0
+        },
+        "seen/chain4": {
+          "n": 18,
+          "correct": 18,
+          "acc": 1.0
+        },
+        "extra/chain4": {
+          "n": 10,
+          "correct": 0,
+          "acc": 0.0
+        },
+        "seen/bridge": {
+          "n": 187,
+          "correct": 187,
+          "acc": 1.0
+        }
+      },
+      "correct": 316,
+      "n": 377
+    }
+  ],
+  "parameters": 193812,
+  "examples": 1069,
+  "training_seconds": 251.90147499999875,
+  "selected_dev_macro": 0.6055555555555555
+}

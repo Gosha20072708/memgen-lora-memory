@@ -1,0 +1,8 @@
+{
+  "primary": "augmented",
+  "dev_scores": {
+    "seen": 0.6055555555555555,
+    "augmented": 0.8477777777777777
+  },
+  "criterion": "highest dev macro exact program; selected before first test rollout"
+}
