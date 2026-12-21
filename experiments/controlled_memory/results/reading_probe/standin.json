@@ -1,0 +1,11 @@
+{
+ "from_weights/direct": 0.825,
+ "from_weights/paraphrase": 0.85,
+ "from_weights/multihop": 0.5,
+ "from_weights/bridge_named": 0.725,
+ "from_weights/multihop_bridge": 0.567,
+ "from_weights/negative": 0.75,
+ "world_knowledge_bridges": 0.4,
+ "test_world_no_memory_says_unknown": 0.775,
+ "read_from_context/direct_6_facts": 0.225
+}

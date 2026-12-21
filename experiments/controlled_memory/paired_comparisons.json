@@ -1,0 +1,34 @@
+{
+  "lora_multi minus lora_single": {
+    "n": 500,
+    "difference": 0.12,
+    "low": 0.08995,
+    "high": 0.154,
+    "wins": 65,
+    "losses": 5
+  },
+  "lora_multi minus text_multi": {
+    "n": 500,
+    "difference": 0.516,
+    "low": 0.47,
+    "high": 0.562,
+    "wins": 267,
+    "losses": 9
+  },
+  "both_multi minus lora_multi": {
+    "n": 500,
+    "difference": -0.062,
+    "low": -0.096,
+    "high": -0.03,
+    "wins": 22,
+    "losses": 53
+  },
+  "lora_multi minus lora_bm25": {
+    "n": 500,
+    "difference": 0.144,
+    "low": 0.11195000000000001,
+    "high": 0.178,
+    "wins": 79,
+    "losses": 7
+  }
+}

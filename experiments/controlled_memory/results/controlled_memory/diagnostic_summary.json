@@ -1,0 +1,137 @@
+{
+  "canonical/lora/ALL": {
+    "n": 206,
+    "correct": 206,
+    "acc": 1
+  },
+  "canonical/text/ALL": {
+    "n": 206,
+    "correct": 3,
+    "acc": 0.014563106796116505
+  },
+  "canonical/both/ALL": {
+    "n": 206,
+    "correct": 184,
+    "acc": 0.8932038834951457
+  },
+  "gold_previous_steps/lora/multihop_2": {
+    "n": 50,
+    "correct": 43,
+    "acc": 0.86
+  },
+  "gold_previous_steps/text/multihop_2": {
+    "n": 50,
+    "correct": 3,
+    "acc": 0.06
+  },
+  "gold_previous_steps/both/multihop_2": {
+    "n": 50,
+    "correct": 40,
+    "acc": 0.8
+  },
+  "gold_previous_steps/lora/multihop_3": {
+    "n": 40,
+    "correct": 34,
+    "acc": 0.85
+  },
+  "gold_previous_steps/text/multihop_3": {
+    "n": 40,
+    "correct": 0,
+    "acc": 0
+  },
+  "gold_previous_steps/both/multihop_3": {
+    "n": 40,
+    "correct": 37,
+    "acc": 0.925
+  },
+  "gold_previous_steps/lora/multihop_4": {
+    "n": 30,
+    "correct": 30,
+    "acc": 1
+  },
+  "gold_previous_steps/text/multihop_4": {
+    "n": 30,
+    "correct": 1,
+    "acc": 0.03333333333333333
+  },
+  "gold_previous_steps/both/multihop_4": {
+    "n": 30,
+    "correct": 27,
+    "acc": 0.9
+  },
+  "gold_fact_then_bridge/base/bridge_named": {
+    "n": 85,
+    "correct": 55,
+    "acc": 0.6470588235294118
+  },
+  "gold_fact_then_bridge/bridge_named/diet": {
+    "n": 25,
+    "correct": 19,
+    "acc": 0.76
+  },
+  "gold_fact_then_bridge/bridge_named/tz": {
+    "n": 25,
+    "correct": 7,
+    "acc": 0.28
+  },
+  "gold_fact_then_bridge/bridge_named/runtime": {
+    "n": 20,
+    "correct": 17,
+    "acc": 0.85
+  },
+  "gold_fact_then_bridge/bridge_named/database": {
+    "n": 15,
+    "correct": 12,
+    "acc": 0.8
+  },
+  "gold_fact_then_bridge/base/indirect_persona": {
+    "n": 85,
+    "correct": 36,
+    "acc": 0.4235294117647059
+  },
+  "gold_fact_then_bridge/indirect_persona/diet": {
+    "n": 25,
+    "correct": 13,
+    "acc": 0.52
+  },
+  "gold_fact_then_bridge/indirect_persona/home_tz": {
+    "n": 20,
+    "correct": 3,
+    "acc": 0.15
+  },
+  "gold_fact_then_bridge/indirect_persona/parents_tz": {
+    "n": 20,
+    "correct": 5,
+    "acc": 0.25
+  },
+  "gold_fact_then_bridge/indirect_persona/python": {
+    "n": 20,
+    "correct": 15,
+    "acc": 0.75
+  },
+  "gold_fact_then_bridge/base/multihop_bridge": {
+    "n": 30,
+    "correct": 22,
+    "acc": 0.7333333333333333
+  },
+  "gold_fact_then_bridge/multihop_bridge/database": {
+    "n": 7,
+    "correct": 7,
+    "acc": 1
+  },
+  "gold_fact_then_bridge/multihop_bridge/diet": {
+    "n": 8,
+    "correct": 6,
+    "acc": 0.75
+  },
+  "gold_fact_then_bridge/multihop_bridge/tz": {
+    "n": 8,
+    "correct": 2,
+    "acc": 0.25
+  },
+  "gold_fact_then_bridge/multihop_bridge/runtime": {
+    "n": 7,
+    "correct": 7,
+    "acc": 1
+  }
+}

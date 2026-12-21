@@ -1,0 +1,57 @@
+{
+  "model_sha256": "daf4202dc27b159a2cfd129b25d20e866ff52817485bb1d97d955a18c6ed618a",
+  "cells_sha256": "a36c65c1c52b9dd5198ba9ac06e543c5d2186e58fd608710f1b8747d14b3f6cf",
+  "n": 5,
+  "seed": 9217,
+  "threads": 2,
+  "setup_seconds": 5.09831250000002,
+  "records": [
+    {
+      "index": 42,
+      "id": "c0042",
+      "seconds": 16.891417400000137,
+      "cpu_seconds": 31.34375,
+      "steps": 80,
+      "loss": 0.0367
+    },
+    {
+      "index": 190,
+      "id": "c0190",
+      "seconds": 13.629517599999872,
+      "cpu_seconds": 25.203125,
+      "steps": 80,
+      "loss": 0.0863
+    },
+    {
+      "index": 70,
+      "id": "c0070",
+      "seconds": 14.953168799999958,
+      "cpu_seconds": 27.515625,
+      "steps": 80,
+      "loss": 0.0652
+    },
+    {
+      "index": 210,
+      "id": "c0210",
+      "seconds": 14.030449800000042,
+      "cpu_seconds": 26.546875,
+      "steps": 80,
+      "loss": 0.0752
+    },
+    {
+      "index": 10,
+      "id": "c0010",
+      "seconds": 13.084951799999999,
+      "cpu_seconds": 20.96875,
+      "steps": 80,
+      "loss": 0.0513
+    }
+  ],
+  "lora_seconds": 72.58950540000001,
+  "lora_cpu_seconds": 131.578125,
+  "lora_serialization_seconds": 0.021441800000047806,
+  "lora_bytes": 940743,
+  "structured_write_seconds": 0.002287699999897086,
+  "structured_bytes": 694,
+  "caveat": "Five sampled cells only; classifier/index construction is shared and excluded; no full-bank extrapolation."
+}

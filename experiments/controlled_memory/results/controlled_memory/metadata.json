@@ -1,0 +1,31 @@
+{
+  "model_sha256": "98af59bbbe3b2ed4e110b4f8906a4a8c7a09125afe16e47fee629a0e607afca7",
+  "bank_sha256": "38499f286cdb357a15cb62dd49105def1aace5bffe17eb5a4db132eb268b075f",
+  "data_sha256": "bf51190ef02aa442dd20c518127976cc410cac96ad9a4d5af2952d2501e67b2b",
+  "world_seed": 7,
+  "n_queries": 600,
+  "model_load_seconds": 23.372651900004712,
+  "classifier_fit_seconds": 29.261463999995613,
+  "cpu": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+  "threads": 2,
+  "torch": "2.15.0+cpu",
+  "transformers": "5.27.1",
+  "methods": [
+    "lora_multi",
+    "text_multi",
+    "both_multi",
+    "lora_single",
+    "text_single",
+    "both_single",
+    "lora_bm25",
+    "text_bm25",
+    "both_bm25",
+    "lora_oracle",
+    "text_oracle",
+    "both_oracle"
+  ],
+  "content_bytes": 8432,
+  "bank_bytes": 38717683,
+  "parameters_per_cell": 45312,
+  "historical_bank_write_seconds": 1401.03
+}
